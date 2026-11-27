@@ -40,13 +40,15 @@ const exhibitDetails = [
   },
 ];
 
+
 const spots: Position[] = [
-  [-2.65, 1.28, 0.38],
-  [0, 1.28, 0.38],
-  [2.65, 1.28, 0.38],
-  [-1.35, -1.37, 0.38],
-  [1.35, -1.37, 0.38],
+  [-2.2, 0, -0.85],       // Career — rear left
+  [1.5, 0, -0.85],        // Research — rear right
+  [-2.65, -0.85, 1.0],   // Campus Life — front left
+  [0, -0.85, 1.2],       // Sports — front center
+  [2.6, -0.85, 1.0],     // Travel — front right
 ];
+
 
 function Box({
   position,
@@ -372,48 +374,246 @@ function CabinetExhibit({
   );
 }
 
-function CabinetFrame() {
+
+function MuseumCorner() {
+  const wood = '#bc8855';
+  const darkWood = '#805337';
+  const sage = '#a4b7a0';
+  const brass = '#c5a36d';
+
+  const displays = [
+    { x: -2.2, z: -0.85, tall: true, width: 2.5 },
+    { x: 1.5, z: -0.85, tall: true, width: 2.5 },
+    { x: -2.65, z: 1.0, tall: false, width: 1.8 },
+    { x: 0, z: 1.2, tall: false, width: 1.8 },
+    { x: 2.6, z: 1.0, tall: false, width: 1.8 },
+  ];
+
   return (
     <group>
-      {/* Deep backing */}
-      <Box position={[0, 0, -0.78]} scale={[8.95, 6, 0.19]} color="#684631" />
-      <Box position={[0, 0, -0.64]} scale={[8.50, 5.62, 0.09]} color="#aa805c" />
+      {/* Wooden floor foundation */}
+      <Box
+        position={[0, -1.96, 0.15]}
+        scale={[9.4, 0.28, 6.05]}
+        color={darkWood}
+      />
 
-      {/* Two warm inner alcoves */}
-      <Box position={[0, 1.22, -0.55]} scale={[8.3, 2.45, 0.06]} color="#c69e74" />
-      <Box position={[0, -1.44, -0.55]} scale={[8.3, 2.25, 0.06]} color="#be956e" />
+      <Box
+        position={[0, -1.79, 0.15]}
+        scale={[9.05, 0.08, 5.75]}
+        color="#d8ab75"
+      />
 
-      {/* Cabinet posts */}
-      {[-4.38, 4.38].map((x) => (
-        <group key={x}>
-          <Box position={[x, 0, 0.05]} scale={[0.38, 6.10, 1.4]} color="#68452f" />
-          <Box position={[x, 0, 0.78]} scale={[0.10, 6.0, 0.06]} color="#a77b53" />
-        </group>
+      {/* Individual wooden floorboards */}
+      {Array.from({ length: 13 }, (_, index) => (
+        <Box
+          key={`plank-${index}`}
+          position={[
+            -4.13 + index * 0.69,
+            -1.738,
+            0.15,
+          ]}
+          scale={[0.65, 0.025, 5.68]}
+          color={
+            index % 3 === 0
+              ? '#e6b983'
+              : index % 3 === 1
+                ? '#d8a46f'
+                : '#dfb17d'
+          }
+        />
       ))}
 
-      {/* Top, middle and bottom shelves */}
-      {[3.02, 0.03, -3.0].map((y) => (
-        <group key={y}>
-          <Box position={[0, y, 0.17]} scale={[8.95, 0.31, 1.6]} color="#744d34" />
-          <Box position={[0, y + 0.105, 0.14]} scale={[8.6, 0.045, 1.47]} color="#bb926b" />
-          <Box position={[0, y - 0.04, 0.99]} scale={[8.55, 0.055, 0.07]} color="#c39e71" />
-        </group>
+      
+{/* =========================================
+    MUSEUM WALLS — CLEAN CORNER CONNECTION
+    ========================================= */}
+
+{/* Back wall */}
+<Box
+  position={[0, 0.55, -2.70]}
+  scale={[9.25, 4.8, 0.22]}
+  color={sage}
+/>
+
+{/* Left wall — extends to the front edge of the floor */}
+<Box
+  position={[-4.55, 0.55, 0.18]}
+  scale={[0.22, 4.8, 6.0]}
+  color="#92a98f"
+/>
+
+{/* Back wall bottom baseboard */}
+<Box
+  position={[0, -1.69, -2.51]}
+  scale={[9.1, 0.18, 0.15]}
+  color={darkWood}
+/>
+
+{/* Left wall bottom baseboard */}
+<Box
+  position={[-4.33, -1.69, 0.18]}
+  scale={[0.15, 0.18, 5.96]}
+  color={darkWood}
+/>
+
+{/* Back wall top trim — starts where left trim ends */}
+<Box
+  position={[0.16, 2.92, -2.59]}
+  scale={[9.10, 0.28, 0.40]}
+  color={wood}
+/>
+
+{/* Left wall top trim — meets rear trim at 90 degrees */}
+<Box
+  position={[-4.58, 2.92, 0.18]}
+  scale={[0.38, 0.28, 5.94]}
+  color={wood}
+/>
+
+{/* Right end post — finishes the exposed back wall edge */}
+<Box
+  position={[4.60, 0.55, -2.55]}
+  scale={[0.12, 4.65, 0.20]}
+  color="#92a98f"
+/>
+
+
+      {/* Decorative panel lines on the back wall */}
+      {[-3.2, 0, 3.2].map((x) => (
+        <Box
+          key={`wall-panel-${x}`}
+          position={[x, 1.08, -2.57]}
+          scale={[0.055, 2.65, 0.045]}
+          color="#8da58b"
+        />
       ))}
 
-      {/* Subtle vertical divisions */}
-      {[-1.43, 1.43].map((x) => (
-        <Box key={x} position={[x, 1.49, -0.32]} scale={[0.09, 2.70, 0.42]} color="#9b724f" />
-      ))}
+      {/* Small wall-mounted exhibition sign */}
+      <Box
+        position={[0, 2.30, -2.48]}
+        scale={[2.10, 0.43, 0.12]}
+        color={darkWood}
+      />
 
-      <Box position={[0, -3.25, -0.20]} scale={[9.30, 0.26, 1.65]} color="#593c2c" />
+      <Box
+        position={[0, 2.30, -2.40]}
+        scale={[1.92, 0.30, 0.035]}
+        color="#e9d8b7"
+      />
 
-      {/* Warm shelf illumination */}
-      <pointLight position={[-2.7, 2.4, 1.2]} intensity={1.3} distance={5} color="#ffd7a0" />
-      <pointLight position={[2.7, 2.4, 1.2]} intensity={1.3} distance={5} color="#ffd7a0" />
-      <pointLight position={[0, -0.9, 1.25]} intensity={1.0} distance={5} color="#ffd7a0" />
+      {/* Five individual wooden exhibition plinths */}
+      {displays.map((display, index) => {
+        const height = display.tall ? 1.24 : 0.52;
+
+        const top = display.tall ? -0.55 : -1.40;
+
+        const centerY = top - height / 2;
+
+        return (
+          <group key={`display-${index}`}>
+            <Box
+              position={[display.x, centerY, display.z]}
+              scale={[display.width, height, 1.55]}
+              color={
+                index % 2 === 0
+                  ? '#b98555'
+                  : '#c39360'
+              }
+            />
+
+            {/* Lighter top surface */}
+            <Box
+              position={[
+                display.x,
+                top + 0.045,
+                display.z,
+              ]}
+              scale={[
+                display.width + 0.12,
+                0.09,
+                1.67,
+              ]}
+              color="#e4b77f"
+            />
+
+            {/* Dark wood lower border */}
+            <Box
+              position={[
+                display.x,
+                -1.72,
+                display.z + 0.68,
+              ]}
+              scale={[
+                display.width + 0.06,
+                0.075,
+                0.10,
+              ]}
+              color={darkWood}
+            />
+
+            {/* Small brass plaque on front */}
+            <Box
+              position={[
+                display.x,
+                centerY,
+                display.z + 0.80,
+              ]}
+              scale={[0.55, 0.22, 0.025]}
+              color={brass}
+              metalness={0.5}
+              roughness={0.4}
+            />
+          </group>
+        );
+      })}
+
+      {/* Decorative potted plant in back corner */}
+      <group position={[3.72, -1.23, -1.58]} scale={0.82}>
+        <mesh castShadow receiveShadow position={[0, 0.02, 0]}>
+          <cylinderGeometry args={[0.16, 0.2, 0.3, 14]} />
+          <meshStandardMaterial color="#eadac4" roughness={0.9} />
+        </mesh>
+
+        {[
+          [-0.14, 0.34, 0],
+          [0.16, 0.43, 0.03],
+          [0, 0.58, -0.12],
+          [-0.06, 0.48, 0.15],
+        ].map(([x, y, z], index) => (
+          <mesh
+            key={`leaf-${index}`}
+            position={[x, y, z]}
+            rotation={[0.2, index * 0.8, -0.3]}
+            castShadow
+          >
+            <sphereGeometry args={[0.13, 10, 8]} />
+            <meshStandardMaterial
+              color={index % 2 === 0 ? '#638567' : '#7a9a76'}
+            />
+          </mesh>
+        ))}
+      </group>
+
+      {/* Warm interior accent lighting */}
+      <pointLight
+        position={[-2.5, 2.1, 0.4]}
+        intensity={1.5}
+        distance={7}
+        color="#ffe0b2"
+      />
+
+      <pointLight
+        position={[2.7, 2.1, 0.4]}
+        intensity={1.5}
+        distance={7}
+        color="#ffe0b2"
+      />
     </group>
   );
 }
+
+
 
 function ResponsiveCamera() {
   const { size, camera } = useThree();
@@ -421,15 +621,17 @@ function ResponsiveCamera() {
   useEffect(() => {
     if (camera instanceof THREE.OrthographicCamera) {
       camera.zoom = Math.min(
-        size.width / 10.4,
-        size.height / 7.55
+        size.width / 13.5,
+        size.height / 10.5
       );
+
       camera.updateProjectionMatrix();
     }
   }, [size.width, size.height, camera]);
 
   return null;
 }
+
 
 function Scene({
   selected,
@@ -455,7 +657,7 @@ function Scene({
         color="#ffe6c7"
       />
 
-      <CabinetFrame />
+      <MuseumCorner />
 
       {spots.map((_, index) => (
         <CabinetExhibit
@@ -468,15 +670,19 @@ function Scene({
 
       <ResponsiveCamera />
 
-      <OrbitControls
-        enablePan={false}
-        enableZoom={false}
-        enableDamping
-        minAzimuthAngle={-0.35}
-        maxAzimuthAngle={0.35}
-        minPolarAngle={Math.PI / 2 - 0.22}
-        maxPolarAngle={Math.PI / 2 + 0.22}
-      />
+      
+        <OrbitControls
+          target={[0, -0.25, 0]}
+          enablePan={false}
+          enableZoom={false}
+          enableDamping
+          dampingFactor={0.08}
+          minAzimuthAngle={0.35}
+          maxAzimuthAngle={0.82}
+          minPolarAngle={0.92}
+          maxPolarAngle={1.42}
+        />
+
     </>
   );
 }
@@ -503,12 +709,14 @@ export default function MemoryCabinet() {
           <div className="memory-cabinet-canvas">
             <Canvas
               orthographic
-              camera={{
-                position: [1.8, 1.0, 13],
-                zoom: 48,
-                near: 0.1,
-                far: 100,
-              }}
+              
+                camera={{
+                  position: [8, 5.5, 12],
+                  zoom: 45,
+                  near: 0.1,
+                  far: 100,
+                }}
+
               shadows
               dpr={[1, 1.6]}
               gl={{ antialias: true }}
