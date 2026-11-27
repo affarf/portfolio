@@ -295,7 +295,6 @@ case 3:
           ))}
           <Box position={[0, 0.45, 0]} scale={[0.32, 0.12, 0.12]} color="#6e4936" />
           <Box position={[0, 0.04, 0.32]} scale={[0.11, 0.12, 0.04]} color="#edcd8d" metalness={0.55} />
-          <Sphere position={[0.21, -0.15, 0.31]} radius={0.10} color="#e2b7a0" />
         </group>
       );
 
