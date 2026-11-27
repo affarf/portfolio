@@ -11,30 +11,31 @@ import './MemoryCabinet.css';
 
 type Position = [number, number, number];
 
+
 const exhibitDetails = [
   {
     name: 'Career',
-    description: 'Building things that make complicated work a little simpler.',
+    description: 'Building dashboards and making complicated work simpler',
     object: 'THE LITTLE COMPUTER',
   },
   {
     name: 'Research',
-    description: 'Exploring what happens when humans and robots interact.',
+    description: 'Exploring how humans and robots interact',
     object: 'THE LITTLE ROBOT',
   },
   {
     name: 'Campus Life',
-    description: 'Good people, big ideas, and plenty of things happening.',
+    description: 'Good people, big ideas, and campus adventures',
     object: 'THE LITTLE TROPHY',
   },
   {
     name: 'Sports & Life',
-    description: 'Some of my favorite memories happen away from a screen.',
+    description: 'Goalkeeper by choice, always up for a challenge',
     object: 'THE GOALKEEPER CORNER',
   },
   {
     name: 'Travel',
-    description: 'Collecting places, moments, and stories along the way.',
+    description: 'Collecting memories, one destination at a time',
     object: 'THE LITTLE SUITCASE',
   },
 ];
@@ -154,24 +155,134 @@ function ExhibitModel({ index }: { index: number }) {
         </group>
       );
 
-    case 3:
-      return (
-        <group>
-          {/* Mini goal + hockey ball */}
-          <Box position={[0, -0.44, -0.16]} scale={[1.45, 0.10, 0.6]} color="#426d4c" />
-          <Box position={[-0.58, -0.05, -0.23]} scale={[0.075, 0.85, 0.08]} color="#f4eee1" />
-          <Box position={[0.58, -0.05, -0.23]} scale={[0.075, 0.85, 0.08]} color="#f4eee1" />
-          <Box position={[0, 0.36, -0.23]} scale={[1.23, 0.075, 0.08]} color="#f4eee1" />
-          {[-0.3, 0, 0.3].map((x) => (
-            <Box key={x} position={[x, -0.05, -0.3]} scale={[0.012, 0.76, 0.015]} color="#b9d2ba" />
-          ))}
-          <Sphere position={[0, -0.22, 0.25]} radius={0.24} color="#f5eee4" />
-          <mesh position={[0.37, -0.16, 0.27]} rotation={[0, 0, -0.55]} castShadow>
-            <cylinderGeometry args={[0.025, 0.035, 0.85, 10]} />
-            <meshStandardMaterial color="#8b4545" />
-          </mesh>
+    
+case 3:
+  return (
+    <group>
+      {/* Small patch of hockey turf */}
+      <Box
+        position={[0, -0.49, 0]}
+        scale={[1.55, 0.10, 0.76]}
+        color="#326345"
+      />
+
+      {/* Miniature goal behind the keeper */}
+      <Box
+        position={[-0.66, -0.06, -0.25]}
+        scale={[0.045, 0.84, 0.045]}
+        color="#f8f2e9"
+      />
+      <Box
+        position={[0.66, -0.06, -0.25]}
+        scale={[0.045, 0.84, 0.045]}
+        color="#f8f2e9"
+      />
+      <Box
+        position={[0, 0.34, -0.25]}
+        scale={[1.36, 0.045, 0.045]}
+        color="#f8f2e9"
+      />
+
+      {/* Goal net */}
+      {[-0.4, -0.2, 0, 0.2, 0.4].map((x) => (
+        <Box
+          key={`net-v-${x}`}
+          position={[x, -0.06, -0.32]}
+          scale={[0.012, 0.77, 0.012]}
+          color="#d3ddcf"
+        />
+      ))}
+      {[-0.25, -0.05, 0.15].map((y) => (
+        <Box
+          key={`net-h-${y}`}
+          position={[0, y, -0.32]}
+          scale={[1.25, 0.012, 0.012]}
+          color="#d3ddcf"
+        />
+      ))}
+
+      {/* Goalkeeper torso — red Wisconsin colors */}
+      <Box
+        position={[0, -0.01, 0.13]}
+        scale={[0.46, 0.42, 0.27]}
+        color="#b63742"
+      />
+
+      {/* Helmet */}
+      <Sphere
+        position={[0, 0.37, 0.13]}
+        radius={0.19}
+        color="#e9e8df"
+      />
+
+      {/* Face cage */}
+      <Box
+        position={[0, 0.35, 0.30]}
+        scale={[0.26, 0.14, 0.035]}
+        color="#323536"
+      />
+
+      {/* Helmet cage bars */}
+      {[-0.08, 0, 0.08].map((x) => (
+        <Box
+          key={`cage-${x}`}
+          position={[x, 0.35, 0.33]}
+          scale={[0.013, 0.15, 0.013]}
+          color="#bfc6c4"
+        />
+      ))}
+
+      {/* Arms */}
+      {[-0.29, 0.29].map((x) => (
+        <Box
+          key={`arm-${x}`}
+          position={[x, -0.08, 0.14]}
+          scale={[0.17, 0.35, 0.22]}
+          color="#b63742"
+        />
+      ))}
+
+      {/* Black goalkeeper leg pads */}
+      {[-0.15, 0.15].map((x) => (
+        <group key={`pad-${x}`}>
+          <Box
+            position={[x, -0.33, 0.16]}
+            scale={[0.23, 0.38, 0.27]}
+            color="#25292a"
+          />
+          <Box
+            position={[x, -0.22, 0.315]}
+            scale={[0.15, 0.025, 0.015]}
+            color="#d2d0c9"
+          />
         </group>
-      );
+      ))}
+
+      {/* Hooked field hockey stick */}
+      <mesh
+        position={[0.46, -0.10, 0.35]}
+        rotation={[0, 0, -0.45]}
+        castShadow
+      >
+        <cylinderGeometry args={[0.025, 0.035, 0.84, 10]} />
+        <meshStandardMaterial color="#e6d7bc" />
+      </mesh>
+
+      <Box
+        position={[0.64, -0.46, 0.35]}
+        scale={[0.22, 0.055, 0.08]}
+        color="#292929"
+      />
+
+      {/* White hockey ball */}
+      <Sphere
+        position={[-0.51, -0.36, 0.28]}
+        radius={0.09}
+        color="#fdfcf9"
+      />
+    </group>
+  );
+
 
     case 4:
       return (
@@ -249,15 +360,6 @@ function CabinetExhibit({
         </group>
       </Float>
 
-      {/* Small brass exhibit marker */}
-      <mesh position={[0, -0.79, 0.56]}>
-        <boxGeometry args={[0.78, 0.10, 0.025]} />
-        <meshStandardMaterial
-          color={selected ? '#efce88' : '#bd9b66'}
-          metalness={0.55}
-          roughness={0.35}
-        />
-      </mesh>
 
       {selected && (
         <pointLight
@@ -371,10 +473,10 @@ function Scene({
         enablePan={false}
         enableZoom={false}
         enableDamping
-        minAzimuthAngle={-0.14}
-        maxAzimuthAngle={0.14}
-        minPolarAngle={Math.PI / 2 - 0.11}
-        maxPolarAngle={Math.PI / 2 + 0.11}
+        minAzimuthAngle={-0.35}
+        maxAzimuthAngle={0.35}
+        minPolarAngle={Math.PI / 2 - 0.22}
+        maxPolarAngle={Math.PI / 2 + 0.22}
       />
     </>
   );
@@ -395,7 +497,6 @@ export default function MemoryCabinet() {
       <header className="memory-cabinet-heading">
         <p className="now-eyebrow">THE LITTLE ARCHIVE / VOL. 01</p>
         <h2 id="memory-cabinet-title">The Curiosity Cabinet</h2>
-        <p>Little things. Big stories.</p>
       </header>
 
       <div className="memory-cabinet-layout">
@@ -404,7 +505,7 @@ export default function MemoryCabinet() {
             <Canvas
               orthographic
               camera={{
-                position: [0, 0.3, 13],
+                position: [1.8, 1.0, 13],
                 zoom: 48,
                 near: 0.1,
                 far: 100,
