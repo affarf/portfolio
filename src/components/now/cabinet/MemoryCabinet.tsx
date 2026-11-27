@@ -1,193 +1,336 @@
 
-/* src/components/now/cabinet/MemoryCabinet.tsx */
-
-import { useState } from 'react';
-import { Canvas } from '@react-three/fiber';
+import { useEffect, useState } from 'react';
+import type { ReactNode } from 'react';
+import * as THREE from 'three';
+import { Canvas, ThreeEvent, useThree } from '@react-three/fiber';
 import { Float, OrbitControls } from '@react-three/drei';
+import { ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { carouselCards } from '../nowData';
 import './MemoryCabinet.css';
 
-const exhibits = [
-  { x: -2.65, y: 1.12, color: '#8b4545' },
-  { x: 0, y: 1.12, color: '#648477' },
-  { x: 2.65, y: 1.12, color: '#c4a856' },
-  { x: -1.35, y: -1.48, color: '#9d675c' },
-  { x: 1.35, y: -1.48, color: '#7a879a' },
+type Position = [number, number, number];
+
+const exhibitDetails = [
+  {
+    name: 'Career',
+    description: 'Building things that make complicated work a little simpler.',
+    object: 'THE LITTLE COMPUTER',
+  },
+  {
+    name: 'Research',
+    description: 'Exploring what happens when humans and robots interact.',
+    object: 'THE LITTLE ROBOT',
+  },
+  {
+    name: 'Campus Life',
+    description: 'Good people, big ideas, and plenty of things happening.',
+    object: 'THE LITTLE TROPHY',
+  },
+  {
+    name: 'Sports & Life',
+    description: 'Some of my favorite memories happen away from a screen.',
+    object: 'THE GOALKEEPER CORNER',
+  },
+  {
+    name: 'Travel',
+    description: 'Collecting places, moments, and stories along the way.',
+    object: 'THE LITTLE SUITCASE',
+  },
 ];
 
-function WoodenBox({
+const spots: Position[] = [
+  [-2.65, 1.28, 0.38],
+  [0, 1.28, 0.38],
+  [2.65, 1.28, 0.38],
+  [-1.35, -1.37, 0.38],
+  [1.35, -1.37, 0.38],
+];
+
+function Box({
   position,
   scale,
-  color = '#916a4c',
+  color,
+  metalness = 0,
+  roughness = 0.78,
 }: {
-  position: [number, number, number];
-  scale: [number, number, number];
-  color?: string;
+  position: Position;
+  scale: Position;
+  color: string;
+  metalness?: number;
+  roughness?: number;
 }) {
   return (
-    <mesh position={position} receiveShadow castShadow>
+    <mesh position={position} castShadow receiveShadow>
       <boxGeometry args={scale} />
       <meshStandardMaterial
         color={color}
-        roughness={0.85}
+        metalness={metalness}
+        roughness={roughness}
       />
     </mesh>
   );
 }
 
-function MiniObject({
+function Sphere({
+  position,
+  radius,
+  color,
+  metalness = 0,
+}: {
+  position: Position;
+  radius: number;
+  color: string;
+  metalness?: number;
+}) {
+  return (
+    <mesh position={position} castShadow>
+      <sphereGeometry args={[radius, 24, 20]} />
+      <meshStandardMaterial
+        color={color}
+        metalness={metalness}
+        roughness={0.48}
+      />
+    </mesh>
+  );
+}
+
+function ExhibitModel({ index }: { index: number }) {
+  switch (index) {
+    case 0:
+      return (
+        <group>
+          {/* Laptop */}
+          <Box position={[0, -0.32, 0.1]} scale={[1.12, 0.09, 0.68]} color="#d1c8b5" metalness={0.3} />
+          <Box position={[0, 0.12, -0.14]} scale={[1.1, 0.8, 0.1]} color="#343b3d" />
+          <Box position={[0, 0.12, -0.075]} scale={[0.96, 0.64, 0.025]} color="#567b78" />
+          <Box position={[0, 0.01, -0.055]} scale={[0.59, 0.035, 0.01]} color="#c2dfc9" />
+          <Box position={[-0.17, -0.10, -0.055]} scale={[0.25, 0.025, 0.01]} color="#e3bf84" />
+          <Box position={[0, -0.375, 0.1]} scale={[1.2, 0.035, 0.74]} color="#a5a49c" />
+        </group>
+      );
+
+    case 1:
+      return (
+        <group>
+          {/* Friendly miniature robot */}
+          <mesh position={[0, -0.10, 0]} castShadow>
+            <capsuleGeometry args={[0.31, 0.49, 8, 20]} />
+            <meshStandardMaterial color="#e8e4db" roughness={0.35} />
+          </mesh>
+          <Sphere position={[0, 0.44, 0.05]} radius={0.30} color="#f3f0e7" />
+          <Box position={[0, 0.44, 0.29]} scale={[0.42, 0.18, 0.09]} color="#314a51" />
+          <Sphere position={[-0.105, 0.45, 0.35]} radius={0.035} color="#b6dfd3" />
+          <Sphere position={[0.105, 0.45, 0.35]} radius={0.035} color="#b6dfd3" />
+          <Box position={[0, -0.52, 0]} scale={[0.82, 0.12, 0.57]} color="#a59a89" />
+        </group>
+      );
+
+    case 2:
+      return (
+        <group>
+          {/* Brass trophy */}
+          <Box position={[0, -0.46, 0]} scale={[0.77, 0.17, 0.57]} color="#533b2e" />
+          <Box position={[0, -0.34, 0]} scale={[0.55, 0.08, 0.42]} color="#c5a367" metalness={0.65} />
+          <mesh position={[0, 0.03, 0]} castShadow>
+            <cylinderGeometry args={[0.39, 0.16, 0.7, 20]} />
+            <meshStandardMaterial color="#d9b873" metalness={0.65} roughness={0.28} />
+          </mesh>
+          <mesh position={[0, 0.39, 0]} castShadow>
+            <cylinderGeometry args={[0.4, 0.4, 0.09, 20]} />
+            <meshStandardMaterial color="#f1d79a" metalness={0.55} roughness={0.3} />
+          </mesh>
+          <Sphere position={[0, 0.59, 0]} radius={0.17} color="#e9c77e" metalness={0.5} />
+          {[-1, 1].map((side) => (
+            <mesh
+              key={side}
+              position={[side * 0.43, 0.12, 0]}
+              rotation={[0, 0, Math.PI / 2]}
+            >
+              <torusGeometry args={[0.20, 0.045, 10, 24]} />
+              <meshStandardMaterial color="#d9b873" metalness={0.6} roughness={0.3} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 3:
+      return (
+        <group>
+          {/* Mini goal + hockey ball */}
+          <Box position={[0, -0.44, -0.16]} scale={[1.45, 0.10, 0.6]} color="#426d4c" />
+          <Box position={[-0.58, -0.05, -0.23]} scale={[0.075, 0.85, 0.08]} color="#f4eee1" />
+          <Box position={[0.58, -0.05, -0.23]} scale={[0.075, 0.85, 0.08]} color="#f4eee1" />
+          <Box position={[0, 0.36, -0.23]} scale={[1.23, 0.075, 0.08]} color="#f4eee1" />
+          {[-0.3, 0, 0.3].map((x) => (
+            <Box key={x} position={[x, -0.05, -0.3]} scale={[0.012, 0.76, 0.015]} color="#b9d2ba" />
+          ))}
+          <Sphere position={[0, -0.22, 0.25]} radius={0.24} color="#f5eee4" />
+          <mesh position={[0.37, -0.16, 0.27]} rotation={[0, 0, -0.55]} castShadow>
+            <cylinderGeometry args={[0.025, 0.035, 0.85, 10]} />
+            <meshStandardMaterial color="#8b4545" />
+          </mesh>
+        </group>
+      );
+
+    case 4:
+      return (
+        <group>
+          {/* Vintage suitcase */}
+          <Box position={[0, -0.04, 0]} scale={[1, 0.81, 0.46]} color="#a56f50" />
+          <Box position={[0, -0.04, 0.24]} scale={[0.94, 0.75, 0.04]} color="#bd8962" />
+          {[-0.33, 0.33].map((x) => (
+            <Box key={x} position={[x, -0.04, 0.28]} scale={[0.07, 0.78, 0.045]} color="#e8c48f" metalness={0.3} />
+          ))}
+          <Box position={[0, 0.45, 0]} scale={[0.32, 0.12, 0.12]} color="#6e4936" />
+          <Box position={[0, 0.04, 0.32]} scale={[0.11, 0.12, 0.04]} color="#edcd8d" metalness={0.55} />
+          <Sphere position={[0.21, -0.15, 0.31]} radius={0.10} color="#e2b7a0" />
+        </group>
+      );
+
+    default:
+      return null;
+  }
+}
+
+function CabinetExhibit({
   index,
   selected,
   onSelect,
 }: {
   index: number;
   selected: boolean;
-  onSelect: () => void;
+  onSelect: (index: number) => void;
 }) {
-  const exhibit = exhibits[index];
+  const [hovered, setHovered] = useState(false);
+  const [x, y, z] = spots[index];
+
+  const active = hovered || selected;
+
+  const handlePointerOver = (event: ThreeEvent<PointerEvent>) => {
+    event.stopPropagation();
+    setHovered(true);
+    document.body.style.cursor = 'pointer';
+  };
+
+  const handlePointerOut = () => {
+    setHovered(false);
+    document.body.style.cursor = '';
+  };
 
   return (
-    <group position={[exhibit.x, exhibit.y, 0.25]}>
+    <group position={[x, y, z]}>
       <Float
-        speed={selected ? 2 : 1.1}
-        rotationIntensity={selected ? 0.12 : 0.03}
-        floatIntensity={selected ? 0.2 : 0.06}
+        speed={1.5}
+        floatIntensity={active ? 0.12 : 0.025}
+        rotationIntensity={active ? 0.07 : 0.012}
       >
         <group
+          position={[0, active ? 0.07 : 0, 0]}
+          scale={active ? 1.09 : 1}
           onClick={(event) => {
             event.stopPropagation();
-            onSelect();
+            onSelect(index);
           }}
-          scale={selected ? 1.12 : 1}
+          onPointerOver={handlePointerOver}
+          onPointerOut={handlePointerOut}
         >
-          {/* Career: miniature computer */}
-          {index === 0 && (
-            <group>
-              <WoodenBox
-                position={[0, -0.3, 0]}
-                scale={[1.1, 0.08, 0.62]}
-                color="#bbb8b0"
-              />
-              <WoodenBox
-                position={[0, 0.08, -0.2]}
-                scale={[1.05, 0.7, 0.1]}
-                color="#3b4142"
-              />
-              <WoodenBox
-                position={[0, 0.08, -0.135]}
-                scale={[0.87, 0.53, 0.025]}
-                color="#6e9f92"
-              />
-            </group>
-          )}
+          <ExhibitModel index={index} />
 
-          {/* Research: little robot */}
-          {index === 1 && (
-            <group>
-              <mesh position={[0, 0.03, 0]} castShadow>
-                <capsuleGeometry args={[0.35, 0.45, 5, 12]} />
-                <meshStandardMaterial color="#e1dfd6" />
-              </mesh>
-              <mesh position={[0, 0.49, 0.05]} castShadow>
-                <sphereGeometry args={[0.3, 20, 16]} />
-                <meshStandardMaterial color="#d6d9d4" />
-              </mesh>
-              {[-0.13, 0.13].map((x) => (
-                <mesh key={x} position={[x, 0.53, 0.325]}>
-                  <sphereGeometry args={[0.045, 12, 12]} />
-                  <meshStandardMaterial color="#384e58" />
-                </mesh>
-              ))}
-            </group>
-          )}
-
-          {/* Leadership: a small trophy */}
-          {index === 2 && (
-            <group>
-              <mesh position={[0, 0.14, 0]} castShadow>
-                <cylinderGeometry args={[0.2, 0.36, 0.65, 10]} />
-                <meshStandardMaterial
-                  color="#d5b66c"
-                  metalness={0.5}
-                  roughness={0.4}
-                />
-              </mesh>
-              <WoodenBox
-                position={[0, -0.32, 0]}
-                scale={[0.65, 0.13, 0.48]}
-                color="#694732"
-              />
-              <mesh position={[0, 0.52, 0]}>
-                <sphereGeometry args={[0.15, 16, 12]} />
-                <meshStandardMaterial color="#f0d38a" />
-              </mesh>
-            </group>
-          )}
-
-          {/* Sports: a ball and small goal */}
-          {index === 3 && (
-            <group>
-              <mesh position={[0, -0.15, 0.2]} castShadow>
-                <sphereGeometry args={[0.4, 24, 16]} />
-                <meshStandardMaterial color="#eee9df" />
-              </mesh>
-              <mesh position={[0, -0.15, 0.2]}>
-                <torusGeometry args={[0.3, 0.025, 8, 24]} />
-                <meshStandardMaterial color="#8b4545" />
-              </mesh>
-              <WoodenBox
-                position={[0, 0.3, -0.2]}
-                scale={[1, 0.07, 0.07]}
-                color="#eee9df"
-              />
-              {[-0.48, 0.48].map((x) => (
-                <WoodenBox
-                  key={x}
-                  position={[x, -0.05, -0.2]}
-                  scale={[0.06, 0.75, 0.06]}
-                  color="#eee9df"
-                />
-              ))}
-            </group>
-          )}
-
-          {/* Travel: miniature suitcase */}
-          {index === 4 && (
-            <group>
-              <WoodenBox
-                position={[0, 0, 0]}
-                scale={[0.88, 0.75, 0.4]}
-                color="#a57357"
-              />
-              <mesh position={[0, 0.47, 0]}>
-                <torusGeometry
-                  args={[0.15, 0.045, 8, 16, Math.PI]}
-                />
-                <meshStandardMaterial color="#e3c692" />
-              </mesh>
-              {[-0.25, 0.25].map((x) => (
-                <WoodenBox
-                  key={x}
-                  position={[x, 0, 0.22]}
-                  scale={[0.06, 0.73, 0.03]}
-                  color="#e8c38b"
-                />
-              ))}
-            </group>
-          )}
-
-          {/* Larger invisible hit area, including for touch */}
-          <mesh>
-            <boxGeometry args={[1.45, 1.45, 1.1]} />
-            <meshBasicMaterial transparent opacity={0} />
+          {/* Generous invisible click target */}
+          <mesh position={[0, 0, 0.08]}>
+            <boxGeometry args={[1.65, 1.5, 1.15]} />
+            <meshBasicMaterial
+              transparent
+              opacity={0}
+              depthWrite={false}
+            />
           </mesh>
         </group>
       </Float>
+
+      {/* Small brass exhibit marker */}
+      <mesh position={[0, -0.79, 0.56]}>
+        <boxGeometry args={[0.78, 0.10, 0.025]} />
+        <meshStandardMaterial
+          color={selected ? '#efce88' : '#bd9b66'}
+          metalness={0.55}
+          roughness={0.35}
+        />
+      </mesh>
+
+      {selected && (
+        <pointLight
+          position={[0, 0.7, 1.4]}
+          intensity={3}
+          distance={3.4}
+          color="#ffe2ac"
+        />
+      )}
     </group>
   );
 }
 
-function CabinetScene({
+function CabinetFrame() {
+  return (
+    <group>
+      {/* Deep backing */}
+      <Box position={[0, 0, -0.78]} scale={[8.95, 6, 0.19]} color="#684631" />
+      <Box position={[0, 0, -0.64]} scale={[8.50, 5.62, 0.09]} color="#aa805c" />
+
+      {/* Two warm inner alcoves */}
+      <Box position={[0, 1.22, -0.55]} scale={[8.3, 2.45, 0.06]} color="#c69e74" />
+      <Box position={[0, -1.44, -0.55]} scale={[8.3, 2.25, 0.06]} color="#be956e" />
+
+      {/* Cabinet posts */}
+      {[-4.38, 4.38].map((x) => (
+        <group key={x}>
+          <Box position={[x, 0, 0.05]} scale={[0.38, 6.10, 1.4]} color="#68452f" />
+          <Box position={[x, 0, 0.78]} scale={[0.10, 6.0, 0.06]} color="#a77b53" />
+        </group>
+      ))}
+
+      {/* Top, middle and bottom shelves */}
+      {[3.02, 0.03, -3.0].map((y) => (
+        <group key={y}>
+          <Box position={[0, y, 0.17]} scale={[8.95, 0.31, 1.6]} color="#744d34" />
+          <Box position={[0, y + 0.105, 0.14]} scale={[8.6, 0.045, 1.47]} color="#bb926b" />
+          <Box position={[0, y - 0.04, 0.99]} scale={[8.55, 0.055, 0.07]} color="#c39e71" />
+        </group>
+      ))}
+
+      {/* Subtle vertical divisions */}
+      {[-1.43, 1.43].map((x) => (
+        <Box key={x} position={[x, 1.49, -0.32]} scale={[0.09, 2.70, 0.42]} color="#9b724f" />
+      ))}
+
+      <Box position={[0, -3.25, -0.20]} scale={[9.30, 0.26, 1.65]} color="#593c2c" />
+
+      {/* Warm shelf illumination */}
+      <pointLight position={[-2.7, 2.4, 1.2]} intensity={1.3} distance={5} color="#ffd7a0" />
+      <pointLight position={[2.7, 2.4, 1.2]} intensity={1.3} distance={5} color="#ffd7a0" />
+      <pointLight position={[0, -0.9, 1.25]} intensity={1.0} distance={5} color="#ffd7a0" />
+    </group>
+  );
+}
+
+function ResponsiveCamera() {
+  const { size, camera } = useThree();
+
+  useEffect(() => {
+    if (camera instanceof THREE.OrthographicCamera) {
+      camera.zoom = Math.min(
+        size.width / 10.4,
+        size.height / 7.55
+      );
+      camera.updateProjectionMatrix();
+    }
+  }, [size.width, size.height, camera]);
+
+  return null;
+}
+
+function Scene({
   selected,
   onSelect,
 }: {
@@ -196,89 +339,63 @@ function CabinetScene({
 }) {
   return (
     <>
-      <color attach="background" args={['#eee5d6']} />
+      <color attach="background" args={['#e9e1d4']} />
 
-      <ambientLight intensity={1.6} />
+      <ambientLight intensity={1.7} />
       <directionalLight
-        position={[3, 7, 6]}
-        intensity={2.2}
+        position={[-3, 7, 7]}
+        intensity={2.1}
         castShadow
         shadow-mapSize={[1024, 1024]}
       />
-      <pointLight
-        position={[-3, 2, 3]}
-        color="#ffdb9c"
-        intensity={2}
+      <directionalLight
+        position={[5, 3, 4]}
+        intensity={0.65}
+        color="#ffe6c7"
       />
 
-      <group>
-        {/* Cabinet back */}
-        <WoodenBox
-          position={[0, 0, -0.65]}
-          scale={[8.6, 5.65, 0.2]}
-          color="#b18b68"
+      <CabinetFrame />
+
+      {spots.map((_, index) => (
+        <CabinetExhibit
+          key={index}
+          index={index}
+          selected={selected === index}
+          onSelect={onSelect}
         />
+      ))}
 
-        {/* Cabinet structure */}
-        {[-4.25, 4.25].map((x) => (
-          <WoodenBox
-            key={x}
-            position={[x, 0, 0]}
-            scale={[0.28, 5.9, 1.35]}
-            color="#785136"
-          />
-        ))}
-
-        {[2.87, 0, -2.87].map((y) => (
-          <WoodenBox
-            key={y}
-            position={[0, y, 0.08]}
-            scale={[8.7, 0.27, 1.35]}
-            color="#785136"
-          />
-        ))}
-
-        {exhibits.map((_, index) => (
-          <MiniObject
-            key={carouselCards[index].id}
-            index={index}
-            selected={selected === index}
-            onSelect={() => onSelect(index)}
-          />
-        ))}
-      </group>
+      <ResponsiveCamera />
 
       <OrbitControls
         enablePan={false}
         enableZoom={false}
         enableDamping
-        minAzimuthAngle={-0.18}
-        maxAzimuthAngle={0.18}
-        minPolarAngle={Math.PI / 2 - 0.14}
-        maxPolarAngle={Math.PI / 2 + 0.14}
+        minAzimuthAngle={-0.14}
+        maxAzimuthAngle={0.14}
+        minPolarAngle={Math.PI / 2 - 0.11}
+        maxPolarAngle={Math.PI / 2 + 0.11}
       />
     </>
   );
 }
 
 export default function MemoryCabinet() {
-  const [selected, setSelected] = useState(0);
-  const card = carouselCards[selected];
+  const [selected, setSelected] = useState<number | null>(null);
+
+  const activeIndex = selected ?? 0;
+  const detail = exhibitDetails[activeIndex];
+  const card = carouselCards[activeIndex];
 
   return (
     <section
       className="memory-cabinet-section"
-      aria-labelledby="cabinet-title"
+      aria-labelledby="memory-cabinet-title"
     >
       <header className="memory-cabinet-heading">
-        <p className="now-eyebrow">
-          THE LITTLE ARCHIVE / VOL. 01
-        </p>
-        <h2 id="cabinet-title">The Curiosity Cabinet</h2>
-        <p>
-          A few little things, and the stories behind them.
-          Pick something to explore.
-        </p>
+        <p className="now-eyebrow">THE LITTLE ARCHIVE / VOL. 01</p>
+        <h2 id="memory-cabinet-title">The Curiosity Cabinet</h2>
+        <p>Little things. Big stories.</p>
       </header>
 
       <div className="memory-cabinet-layout">
@@ -287,64 +404,80 @@ export default function MemoryCabinet() {
             <Canvas
               orthographic
               camera={{
-                position: [0, 0.6, 12],
+                position: [0, 0.3, 13],
                 zoom: 48,
                 near: 0.1,
                 far: 100,
               }}
               shadows
-              dpr={[1, 1.75]}
+              dpr={[1, 1.6]}
               gl={{ antialias: true }}
+              fallback={
+                <div className="memory-cabinet-fallback">
+                  Choose an exhibit below to explore.
+                </div>
+              }
             >
-              <CabinetScene
-                selected={selected}
-                onSelect={setSelected}
-              />
+              <Scene selected={activeIndex} onSelect={setSelected} />
             </Canvas>
           </div>
 
-          <p className="memory-cabinet-hint">
-            CLICK AN OBJECT OR CHOOSE AN EXHIBIT BELOW
-          </p>
+          <div className="memory-cabinet-bottom">
+            <p className="memory-cabinet-hint">
+              ✦ PICK SOMETHING UP
+            </p>
 
-          <div
-            className="memory-cabinet-choices"
-            aria-label="Choose a cabinet exhibit"
-          >
-            {carouselCards.map((item, index) => (
-              <button
-                type="button"
-                key={item.id}
-                className={selected === index ? 'is-selected' : ''}
-                onClick={() => setSelected(index)}
-                aria-pressed={selected === index}
-              >
-                {item.label}
-              </button>
-            ))}
+            <nav
+              className="memory-cabinet-choices"
+              aria-label="Cabinet exhibits"
+            >
+              {exhibitDetails.map((item, index) => (
+                <button
+                  key={item.name}
+                  type="button"
+                  className={activeIndex === index ? 'is-selected' : ''}
+                  onClick={() => setSelected(index)}
+                  aria-pressed={activeIndex === index}
+                >
+                  {String(index + 1).padStart(2, '0')}
+                </button>
+              ))}
+            </nav>
           </div>
         </div>
 
         <article className="memory-cabinet-story">
-          <p className="now-eyebrow">
-            EXHIBIT {String(selected + 1).padStart(2, '0')}
-            {' / '}
-            {String(carouselCards.length).padStart(2, '0')}
-          </p>
+          <div className="memory-cabinet-story-heading">
+            <p className="now-eyebrow">
+              EXHIBIT {String(activeIndex + 1).padStart(2, '0')}
+              {' / '}
+              {String(exhibitDetails.length).padStart(2, '0')}
+            </p>
 
-          <h3>{card.label}</h3>
-
-          <p className="memory-cabinet-description">
-            {card.content}
-          </p>
+            <h3>{detail.name}</h3>
+            <p className="memory-cabinet-description">
+              {detail.description}
+            </p>
+          </div>
 
           <figure className="memory-cabinet-photo">
-            <img src={card.image} alt={card.label} />
+            <img
+              key={card.image}
+              src={card.image}
+              alt={card.label}
+              loading="lazy"
+            />
           </figure>
 
-          <p className="memory-cabinet-caption">
-            A LITTLE PIECE OF LIFE LATELY
-          </p>
+          <div className="memory-cabinet-story-footer">
+            <span>{detail.object}</span>
+            {activeIndex === 3 && (
+              <Link to="/game">
+                BEAT THE KEEPER
+                <ArrowUpRight size={13} aria-hidden="true" />
+              </Link>
+            )}
+          </div>
         </article>
       </div>
     </section>
