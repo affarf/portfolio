@@ -569,7 +569,7 @@ function MuseumCorner() {
       })}
 
       {/* Decorative potted plant in back corner */}
-      <group position={[3.72, -1.23, -1.58]} scale={0.82}>
+      <group position={[3.72, -1.62, -1.58]} scale={0.82}>
         <mesh castShadow receiveShadow position={[0, 0.02, 0]}>
           <cylinderGeometry args={[0.16, 0.2, 0.3, 14]} />
           <meshStandardMaterial color="#eadac4" roughness={0.9} />
