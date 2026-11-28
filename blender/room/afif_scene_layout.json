@@ -1,0 +1,9092 @@
+{
+  "objects": [
+    {
+      "name": "ART | framed poster 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -3.17,
+        2.797,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.55,
+        0.09,
+        0.66
+      ],
+      "bounds_min": [
+        -3.445,
+        2.752,
+        3.31
+      ],
+      "bounds_max": [
+        -2.895,
+        2.842,
+        3.97
+      ]
+    },
+    {
+      "name": "ART | framed poster 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -2.48,
+        2.797,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.55,
+        0.09,
+        0.66
+      ],
+      "bounds_min": [
+        -2.755,
+        2.752,
+        3.31
+      ],
+      "bounds_max": [
+        -2.205,
+        2.842,
+        3.97
+      ]
+    },
+    {
+      "name": "ART | framed poster 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.79,
+        2.797,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.55,
+        0.09,
+        0.66
+      ],
+      "bounds_min": [
+        -2.065,
+        2.752,
+        3.31
+      ],
+      "bounds_max": [
+        -1.515,
+        2.842,
+        3.97
+      ]
+    },
+    {
+      "name": "ART | framed poster 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.1,
+        2.797,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.55,
+        0.09,
+        0.66
+      ],
+      "bounds_min": [
+        -1.375,
+        2.752,
+        3.31
+      ],
+      "bounds_max": [
+        -0.825,
+        2.842,
+        3.97
+      ]
+    },
+    {
+      "name": "ART | photo tile 0-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -2.22,
+        2.753,
+        2.99
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.34,
+        2.743,
+        2.865
+      ],
+      "bounds_max": [
+        -2.1,
+        2.763,
+        3.115
+      ]
+    },
+    {
+      "name": "ART | photo tile 0-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -2.22,
+        2.753,
+        2.67
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.34,
+        2.743,
+        2.545
+      ],
+      "bounds_max": [
+        -2.1,
+        2.763,
+        2.795
+      ]
+    },
+    {
+      "name": "ART | photo tile 0-2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -2.22,
+        2.753,
+        2.35
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.34,
+        2.743,
+        2.225
+      ],
+      "bounds_max": [
+        -2.1,
+        2.763,
+        2.475
+      ]
+    },
+    {
+      "name": "ART | photo tile 1-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.91,
+        2.753,
+        2.99
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.03,
+        2.743,
+        2.865
+      ],
+      "bounds_max": [
+        -1.79,
+        2.763,
+        3.115
+      ]
+    },
+    {
+      "name": "ART | photo tile 1-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.91,
+        2.753,
+        2.67
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.03,
+        2.743,
+        2.545
+      ],
+      "bounds_max": [
+        -1.79,
+        2.763,
+        2.795
+      ]
+    },
+    {
+      "name": "ART | photo tile 1-2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.91,
+        2.753,
+        2.35
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -2.03,
+        2.743,
+        2.225
+      ],
+      "bounds_max": [
+        -1.79,
+        2.763,
+        2.475
+      ]
+    },
+    {
+      "name": "ART | photo tile 2-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.6,
+        2.753,
+        2.99
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -1.72,
+        2.743,
+        2.865
+      ],
+      "bounds_max": [
+        -1.48,
+        2.763,
+        3.115
+      ]
+    },
+    {
+      "name": "ART | photo tile 2-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.6,
+        2.753,
+        2.67
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -1.72,
+        2.743,
+        2.545
+      ],
+      "bounds_max": [
+        -1.48,
+        2.763,
+        2.795
+      ]
+    },
+    {
+      "name": "ART | photo tile 2-2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.6,
+        2.753,
+        2.35
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.02,
+        0.25
+      ],
+      "bounds_min": [
+        -1.72,
+        2.743,
+        2.225
+      ],
+      "bounds_max": [
+        -1.48,
+        2.763,
+        2.475
+      ]
+    },
+    {
+      "name": "ART | picture 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -3.17,
+        2.742,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.45,
+        0.014,
+        0.57
+      ],
+      "bounds_min": [
+        -3.395,
+        2.735,
+        3.355
+      ],
+      "bounds_max": [
+        -2.945,
+        2.749,
+        3.925
+      ]
+    },
+    {
+      "name": "ART | picture 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -2.48,
+        2.742,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.45,
+        0.014,
+        0.57
+      ],
+      "bounds_min": [
+        -2.705,
+        2.735,
+        3.355
+      ],
+      "bounds_max": [
+        -2.255,
+        2.749,
+        3.925
+      ]
+    },
+    {
+      "name": "ART | picture 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.79,
+        2.742,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.45,
+        0.014,
+        0.57
+      ],
+      "bounds_min": [
+        -2.015,
+        2.735,
+        3.355
+      ],
+      "bounds_max": [
+        -1.565,
+        2.749,
+        3.925
+      ]
+    },
+    {
+      "name": "ART | picture 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -1.1,
+        2.742,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.45,
+        0.014,
+        0.57
+      ],
+      "bounds_min": [
+        -1.325,
+        2.735,
+        3.355
+      ],
+      "bounds_max": [
+        -0.875,
+        2.749,
+        3.925
+      ]
+    },
+    {
+      "name": "ART | sconce mount",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        4.13,
+        2.78,
+        2.87
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.16,
+        0.11,
+        0.2
+      ],
+      "bounds_min": [
+        4.05,
+        2.725,
+        2.77
+      ],
+      "bounds_max": [
+        4.21,
+        2.835,
+        2.97
+      ]
+    },
+    {
+      "name": "BED | blue foot blanket",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Bed"
+      ],
+      "parent": null,
+      "location": [
+        3.255,
+        -1.396,
+        1.1
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.56,
+        0.72,
+        0.13
+      ],
+      "bounds_min": [
+        1.975,
+        -1.756,
+        1.035
+      ],
+      "bounds_max": [
+        4.535,
+        -1.036,
+        1.165
+      ]
+    },
+    {
+      "name": "BED | gray duvet",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Bed"
+      ],
+      "parent": null,
+      "location": [
+        3.255,
+        0.284,
+        0.97
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.56,
+        3.94,
+        0.24
+      ],
+      "bounds_min": [
+        1.975,
+        -1.686,
+        0.85
+      ],
+      "bounds_max": [
+        4.535,
+        2.254,
+        1.09
+      ]
+    },
+    {
+      "name": "BED | ivory mattress",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Bed"
+      ],
+      "parent": null,
+      "location": [
+        3.255,
+        0.464,
+        0.79
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.59,
+        4.75,
+        0.26
+      ],
+      "bounds_min": [
+        1.96,
+        -1.911,
+        0.66
+      ],
+      "bounds_max": [
+        4.55,
+        2.839,
+        0.92
+      ]
+    },
+    {
+      "name": "BED | white pillow",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Bed"
+      ],
+      "parent": null,
+      "location": [
+        3.2221,
+        2.5061,
+        0.989
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.99,
+        0.52,
+        0.2
+      ],
+      "bounds_min": [
+        2.2271,
+        2.2461,
+        0.889
+      ],
+      "bounds_max": [
+        4.2171,
+        2.7661,
+        1.089
+      ]
+    },
+    {
+      "name": "BED | wood frame",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Bed"
+      ],
+      "parent": null,
+      "location": [
+        3.255,
+        0.464,
+        0.39
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.67,
+        4.85,
+        0.73
+      ],
+      "bounds_min": [
+        1.92,
+        -1.961,
+        0.025
+      ],
+      "bounds_max": [
+        4.59,
+        2.889,
+        0.755
+      ]
+    },
+    {
+      "name": "CAPS | hat 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.72,
+        3.74
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.48,
+        0.24,
+        0.28
+      ],
+      "bounds_min": [
+        -4.29,
+        2.6,
+        3.6
+      ],
+      "bounds_max": [
+        -3.81,
+        2.84,
+        3.88
+      ]
+    },
+    {
+      "name": "CAPS | hat 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.72,
+        3.34
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.48,
+        0.24,
+        0.28
+      ],
+      "bounds_min": [
+        -4.29,
+        2.6,
+        3.2
+      ],
+      "bounds_max": [
+        -3.81,
+        2.84,
+        3.48
+      ]
+    },
+    {
+      "name": "CAPS | hat 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.72,
+        2.94
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.48,
+        0.24,
+        0.28
+      ],
+      "bounds_min": [
+        -4.29,
+        2.6,
+        2.8
+      ],
+      "bounds_max": [
+        -3.81,
+        2.84,
+        3.08
+      ]
+    },
+    {
+      "name": "CAPS | hat 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.72,
+        2.54
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.48,
+        0.24,
+        0.28
+      ],
+      "bounds_min": [
+        -4.29,
+        2.6,
+        2.4
+      ],
+      "bounds_max": [
+        -3.81,
+        2.84,
+        2.68
+      ]
+    },
+    {
+      "name": "CAPS | hook 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.58,
+        3.64
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.055,
+        0.13,
+        0.033
+      ],
+      "bounds_min": [
+        -4.0775,
+        2.515,
+        3.6235
+      ],
+      "bounds_max": [
+        -4.0225,
+        2.645,
+        3.6565
+      ]
+    },
+    {
+      "name": "CAPS | hook 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.58,
+        3.24
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.055,
+        0.13,
+        0.033
+      ],
+      "bounds_min": [
+        -4.0775,
+        2.515,
+        3.2235
+      ],
+      "bounds_max": [
+        -4.0225,
+        2.645,
+        3.2565
+      ]
+    },
+    {
+      "name": "CAPS | hook 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.58,
+        2.84
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.055,
+        0.13,
+        0.033
+      ],
+      "bounds_min": [
+        -4.0775,
+        2.515,
+        2.8235
+      ],
+      "bounds_max": [
+        -4.0225,
+        2.645,
+        2.8565
+      ]
+    },
+    {
+      "name": "CAPS | hook 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wall Art"
+      ],
+      "parent": null,
+      "location": [
+        -4.05,
+        2.58,
+        2.44
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.055,
+        0.13,
+        0.033
+      ],
+      "bounds_min": [
+        -4.0775,
+        2.515,
+        2.4235
+      ],
+      "bounds_max": [
+        -4.0225,
+        2.645,
+        2.4565
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 00-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -4.08,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -4.417,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.743,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 01-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -3.4,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.737,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -3.063,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 02-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.72,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -3.057,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -2.383,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 03-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -2.04,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -2.377,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.703,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 04-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -1.36,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.697,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -1.023,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 05-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        -0.68,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -1.017,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        -0.343,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 06-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        -0.337,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        0.337,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 07-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.68,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        0.343,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        1.017,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 08-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        1.36,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.023,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        1.697,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 09-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.04,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        1.703,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        2.377,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 10-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        2.72,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        2.383,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        3.057,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 11-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        3.4,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.063,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        3.737,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        -2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        -2.867,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        -2.2352,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        -1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        -2.2292,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        -1.5974,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        -1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        -1.5914,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        -0.9597,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        -0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        -0.9537,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        -0.3219,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        0.0,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        -0.3159,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        0.3159,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        0.6378,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        0.3219,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        0.9537,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        1.2756,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        0.9597,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        1.5914,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        1.9133,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        1.5974,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        2.2292,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | checker 12-08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        4.08,
+        2.5511,
+        0.119
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.674,
+        0.6318,
+        0.025
+      ],
+      "bounds_min": [
+        3.743,
+        2.2352,
+        0.1065
+      ],
+      "bounds_max": [
+        4.417,
+        2.867,
+        0.1315
+      ]
+    },
+    {
+      "name": "CARPET | underlay",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Carpet"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.096
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        8.95,
+        5.83,
+        0.028
+      ],
+      "bounds_min": [
+        -4.475,
+        -2.915,
+        0.082
+      ],
+      "bounds_max": [
+        4.475,
+        2.915,
+        0.11
+      ]
+    },
+    {
+      "name": "CHAIR | arm -1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.7971,
+        0.3505,
+        1.523
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.18,
+        0.48,
+        0.1
+      ],
+      "bounds_min": [
+        -2.8871,
+        0.1105,
+        1.473
+      ],
+      "bounds_max": [
+        -2.7071,
+        0.5905,
+        1.573
+      ]
+    },
+    {
+      "name": "CHAIR | arm 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.5571,
+        0.3505,
+        1.523
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.18,
+        0.48,
+        0.1
+      ],
+      "bounds_min": [
+        -1.6471,
+        0.1105,
+        1.473
+      ],
+      "bounds_max": [
+        -1.4671,
+        0.5905,
+        1.573
+      ]
+    },
+    {
+      "name": "CHAIR | arm support -1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.7971,
+        0.4105,
+        1.363
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.065,
+        0.07,
+        0.24
+      ],
+      "bounds_min": [
+        -2.8296,
+        0.3755,
+        1.243
+      ],
+      "bounds_max": [
+        -2.7646,
+        0.4455,
+        1.483
+      ]
+    },
+    {
+      "name": "CHAIR | arm support 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.5571,
+        0.4105,
+        1.363
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.065,
+        0.07,
+        0.24
+      ],
+      "bounds_min": [
+        -1.5896,
+        0.3755,
+        1.243
+      ],
+      "bounds_max": [
+        -1.5246,
+        0.4455,
+        1.483
+      ]
+    },
+    {
+      "name": "CHAIR | back leather panel",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        -0.1635,
+        1.983
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.75,
+        0.04,
+        1.15
+      ],
+      "bounds_min": [
+        -2.5521,
+        -0.1835,
+        1.408
+      ],
+      "bounds_max": [
+        -1.8021,
+        -0.1435,
+        2.558
+      ]
+    },
+    {
+      "name": "CHAIR | brand",
+      "type": "FONT",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        -0.1615,
+        2.663
+      ],
+      "rotation_degrees": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.3571,
+        0.084,
+        0.004
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "CHAIR | outer backrest",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        -0.0195,
+        1.993
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.07,
+        0.24,
+        1.42
+      ],
+      "bounds_min": [
+        -2.7121,
+        -0.1395,
+        1.283
+      ],
+      "bounds_max": [
+        -1.6421,
+        0.1005,
+        2.703
+      ]
+    },
+    {
+      "name": "CHAIR | pedestal",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        0.3505,
+        0.753
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.18,
+        0.18,
+        0.58
+      ],
+      "bounds_min": [
+        -2.2671,
+        0.2605,
+        0.463
+      ],
+      "bounds_max": [
+        -2.0871,
+        0.4405,
+        1.043
+      ]
+    },
+    {
+      "name": "CHAIR | red racing wing -1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.6271,
+        -0.0395,
+        2.033
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.27,
+        0.3,
+        1.24
+      ],
+      "bounds_min": [
+        -2.7621,
+        -0.1895,
+        1.413
+      ],
+      "bounds_max": [
+        -2.4921,
+        0.1105,
+        2.653
+      ]
+    },
+    {
+      "name": "CHAIR | red racing wing 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.7271,
+        -0.0395,
+        2.033
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.27,
+        0.3,
+        1.24
+      ],
+      "bounds_min": [
+        -1.8621,
+        -0.1895,
+        1.413
+      ],
+      "bounds_max": [
+        -1.5921,
+        0.1105,
+        2.653
+      ]
+    },
+    {
+      "name": "CHAIR | red upper headrest",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        -0.0195,
+        2.683
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.84,
+        0.22,
+        0.2
+      ],
+      "bounds_min": [
+        -2.5971,
+        -0.1295,
+        2.583
+      ],
+      "bounds_max": [
+        -1.7571,
+        0.0905,
+        2.783
+      ]
+    },
+    {
+      "name": "CHAIR | seat cushion",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        0.3505,
+        1.253
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.79,
+        0.73,
+        0.14
+      ],
+      "bounds_min": [
+        -2.5721,
+        -0.0145,
+        1.183
+      ],
+      "bounds_max": [
+        -1.7821,
+        0.7155,
+        1.323
+      ]
+    },
+    {
+      "name": "CHAIR | seat red bolster -1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.5971,
+        0.3505,
+        1.293
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.32,
+        0.9,
+        0.24
+      ],
+      "bounds_min": [
+        -2.7571,
+        -0.0995,
+        1.173
+      ],
+      "bounds_max": [
+        -2.4371,
+        0.8005,
+        1.413
+      ]
+    },
+    {
+      "name": "CHAIR | seat red bolster 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.7571,
+        0.3505,
+        1.293
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.32,
+        0.9,
+        0.24
+      ],
+      "bounds_min": [
+        -1.9171,
+        -0.0995,
+        1.173
+      ],
+      "bounds_max": [
+        -1.5971,
+        0.8005,
+        1.413
+      ]
+    },
+    {
+      "name": "CHAIR | seat shell",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.1771,
+        0.3505,
+        1.133
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.98,
+        0.9,
+        0.22
+      ],
+      "bounds_min": [
+        -2.6671,
+        -0.0995,
+        1.023
+      ],
+      "bounds_max": [
+        -1.6871,
+        0.8005,
+        1.243
+      ]
+    },
+    {
+      "name": "CHAIR | wheel 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.6871,
+        0.3505,
+        0.418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.19,
+        0.17,
+        0.16
+      ],
+      "bounds_min": [
+        -1.7821,
+        0.2655,
+        0.338
+      ],
+      "bounds_max": [
+        -1.5921,
+        0.4355,
+        0.498
+      ]
+    },
+    {
+      "name": "CHAIR | wheel 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.0257,
+        0.8165,
+        0.418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.19,
+        0.17,
+        0.16
+      ],
+      "bounds_min": [
+        -2.1207,
+        0.7315,
+        0.338
+      ],
+      "bounds_max": [
+        -1.9307,
+        0.9015,
+        0.498
+      ]
+    },
+    {
+      "name": "CHAIR | wheel 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.5735,
+        0.6385,
+        0.418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.19,
+        0.17,
+        0.16
+      ],
+      "bounds_min": [
+        -2.6685,
+        0.5535,
+        0.338
+      ],
+      "bounds_max": [
+        -2.4785,
+        0.7235,
+        0.498
+      ]
+    },
+    {
+      "name": "CHAIR | wheel 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.5735,
+        0.0625,
+        0.418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.19,
+        0.17,
+        0.16
+      ],
+      "bounds_min": [
+        -2.6685,
+        -0.0225,
+        0.338
+      ],
+      "bounds_max": [
+        -2.4785,
+        0.1475,
+        0.498
+      ]
+    },
+    {
+      "name": "CHAIR | wheel 4",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.0257,
+        -0.1155,
+        0.418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.19,
+        0.17,
+        0.16
+      ],
+      "bounds_min": [
+        -2.1207,
+        -0.2005,
+        0.338
+      ],
+      "bounds_max": [
+        -1.9307,
+        -0.0305,
+        0.498
+      ]
+    },
+    {
+      "name": "CHAIR | wheel spoke 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -1.9471,
+        0.3505,
+        0.473
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.53,
+        0.1,
+        0.07
+      ],
+      "bounds_min": [
+        -2.2121,
+        0.3005,
+        0.438
+      ],
+      "bounds_max": [
+        -1.6821,
+        0.4005,
+        0.508
+      ]
+    },
+    {
+      "name": "CHAIR | wheel spoke 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.106,
+        0.5692,
+        0.473
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        72.0
+      ],
+      "dimensions": [
+        0.53,
+        0.1,
+        0.07
+      ],
+      "bounds_min": [
+        -2.2355,
+        0.3018,
+        0.438
+      ],
+      "bounds_max": [
+        -1.9766,
+        0.8367,
+        0.508
+      ]
+    },
+    {
+      "name": "CHAIR | wheel spoke 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.3632,
+        0.4857,
+        0.473
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        144.0
+      ],
+      "dimensions": [
+        0.53,
+        0.1,
+        0.07
+      ],
+      "bounds_min": [
+        -2.607,
+        0.2895,
+        0.438
+      ],
+      "bounds_max": [
+        -2.1194,
+        0.6819,
+        0.508
+      ]
+    },
+    {
+      "name": "CHAIR | wheel spoke 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.3632,
+        0.2153,
+        0.473
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        -144.0
+      ],
+      "dimensions": [
+        0.53,
+        0.1,
+        0.07
+      ],
+      "bounds_min": [
+        -2.607,
+        0.0191,
+        0.438
+      ],
+      "bounds_max": [
+        -2.1194,
+        0.4115,
+        0.508
+      ]
+    },
+    {
+      "name": "CHAIR | wheel spoke 4",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Gaming Chair"
+      ],
+      "parent": null,
+      "location": [
+        -2.106,
+        0.1318,
+        0.473
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        -72.0
+      ],
+      "dimensions": [
+        0.53,
+        0.1,
+        0.07
+      ],
+      "bounds_min": [
+        -2.2355,
+        -0.1357,
+        0.438
+      ],
+      "bounds_max": [
+        -1.9766,
+        0.3992,
+        0.508
+      ]
+    },
+    {
+      "name": "DESK | black desktop",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -2.5722,
+        1.9378,
+        1.2525
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        3.08,
+        1.28,
+        0.12
+      ],
+      "bounds_min": [
+        -4.1122,
+        1.2978,
+        1.1925
+      ],
+      "bounds_max": [
+        -1.0322,
+        2.5778,
+        1.3125
+      ]
+    },
+    {
+      "name": "DESK | code line 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.1622,
+        2.3958,
+        2.2725
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.61,
+        0.008,
+        0.014
+      ],
+      "bounds_min": [
+        -3.4672,
+        2.3918,
+        2.2655
+      ],
+      "bounds_max": [
+        -2.8572,
+        2.3998,
+        2.2795
+      ]
+    },
+    {
+      "name": "DESK | code line 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.1622,
+        2.3958,
+        2.1675
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.565,
+        0.008,
+        0.014
+      ],
+      "bounds_min": [
+        -3.4447,
+        2.3918,
+        2.1605
+      ],
+      "bounds_max": [
+        -2.8797,
+        2.3998,
+        2.1745
+      ]
+    },
+    {
+      "name": "DESK | code line 2",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.1622,
+        2.3958,
+        2.0625
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.52,
+        0.008,
+        0.014
+      ],
+      "bounds_min": [
+        -3.4222,
+        2.3918,
+        2.0555
+      ],
+      "bounds_max": [
+        -2.9022,
+        2.3998,
+        2.0695
+      ]
+    },
+    {
+      "name": "DESK | code line 3",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.1622,
+        2.3958,
+        1.9575
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.475,
+        0.008,
+        0.014
+      ],
+      "bounds_min": [
+        -3.3997,
+        2.3918,
+        1.9505
+      ],
+      "bounds_max": [
+        -2.9247,
+        2.3998,
+        1.9645
+      ]
+    },
+    {
+      "name": "DESK | code line 4",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.1622,
+        2.3958,
+        1.8525
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.43,
+        0.008,
+        0.014
+      ],
+      "bounds_min": [
+        -3.3772,
+        2.3918,
+        1.8455
+      ],
+      "bounds_max": [
+        -2.9472,
+        2.3998,
+        1.8595
+      ]
+    },
+    {
+      "name": "DESK | keyboard",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -3.0722,
+        1.5578,
+        1.3325
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.76,
+        0.24,
+        0.028
+      ],
+      "bounds_min": [
+        -3.4522,
+        1.4378,
+        1.3185
+      ],
+      "bounds_max": [
+        -2.6922,
+        1.6778,
+        1.3465
+      ]
+    },
+    {
+      "name": "DESK | laptop base",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -1.9022,
+        1.7678,
+        1.3525
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.78,
+        0.56,
+        0.055
+      ],
+      "bounds_min": [
+        -2.2922,
+        1.4878,
+        1.325
+      ],
+      "bounds_max": [
+        -1.5122,
+        2.0478,
+        1.38
+      ]
+    },
+    {
+      "name": "DESK | laptop screen",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -1.9022,
+        2.0028,
+        1.6525
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.68,
+        0.012,
+        0.49
+      ],
+      "bounds_min": [
+        -2.2422,
+        1.9968,
+        1.4075
+      ],
+      "bounds_max": [
+        -1.5622,
+        2.0088,
+        1.8975
+      ]
+    },
+    {
+      "name": "DESK | laptop upright",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -1.9022,
+        2.0378,
+        1.6525
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.78,
+        0.055,
+        0.59
+      ],
+      "bounds_min": [
+        -2.2922,
+        2.0103,
+        1.3575
+      ],
+      "bounds_max": [
+        -1.5122,
+        2.0653,
+        1.9475
+      ]
+    },
+    {
+      "name": "DESK | leg x-0.09 y1.42",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -1.1722,
+        1.3978,
+        0.6825
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.07,
+        1.17
+      ],
+      "bounds_min": [
+        -1.2072,
+        1.3628,
+        0.0975
+      ],
+      "bounds_max": [
+        -1.1372,
+        1.4328,
+        1.2675
+      ]
+    },
+    {
+      "name": "DESK | leg x-0.09 y2.48",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -1.1722,
+        2.4578,
+        0.6825
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.07,
+        1.17
+      ],
+      "bounds_min": [
+        -1.2072,
+        2.4228,
+        0.0975
+      ],
+      "bounds_max": [
+        -1.1372,
+        2.4928,
+        1.2675
+      ]
+    },
+    {
+      "name": "DESK | leg x-2.92 y1.42",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -4.0022,
+        1.3978,
+        0.6825
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.07,
+        1.17
+      ],
+      "bounds_min": [
+        -4.0372,
+        1.3628,
+        0.0975
+      ],
+      "bounds_max": [
+        -3.9672,
+        1.4328,
+        1.2675
+      ]
+    },
+    {
+      "name": "DESK | leg x-2.92 y2.48",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -4.0022,
+        2.4578,
+        0.6825
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.07,
+        1.17
+      ],
+      "bounds_min": [
+        -4.0372,
+        2.4228,
+        0.0975
+      ],
+      "bounds_max": [
+        -3.9672,
+        2.4928,
+        1.2675
+      ]
+    },
+    {
+      "name": "DESK | monitor face",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -2.9922,
+        2.4068,
+        2.0725
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.07,
+        0.012,
+        0.71
+      ],
+      "bounds_min": [
+        -3.5272,
+        2.4008,
+        1.7175
+      ],
+      "bounds_max": [
+        -2.4572,
+        2.4128,
+        2.4275
+      ]
+    },
+    {
+      "name": "DESK | monitor foot",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -2.9922,
+        2.3178,
+        1.3925
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.51,
+        0.32,
+        0.04
+      ],
+      "bounds_min": [
+        -3.2472,
+        2.1578,
+        1.3725
+      ],
+      "bounds_max": [
+        -2.7372,
+        2.4778,
+        1.4125
+      ]
+    },
+    {
+      "name": "DESK | monitor neck",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -2.9922,
+        2.4778,
+        1.6225
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.08,
+        0.25
+      ],
+      "bounds_min": [
+        -3.0272,
+        2.4378,
+        1.4975
+      ],
+      "bounds_max": [
+        -2.9572,
+        2.5178,
+        1.7475
+      ]
+    },
+    {
+      "name": "DESK | monitor outer",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Career Desk"
+      ],
+      "parent": null,
+      "location": [
+        -2.9922,
+        2.4678,
+        2.0725
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.2,
+        0.1,
+        0.84
+      ],
+      "bounds_min": [
+        -3.5922,
+        2.4178,
+        1.6525
+      ],
+      "bounds_max": [
+        -2.3922,
+        2.5178,
+        2.4925
+      ]
+    },
+    {
+      "name": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "type": "EMPTY",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": null,
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | bag body",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.9253
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        1.48,
+        0.72,
+        1.64
+      ],
+      "bounds_min": [
+        -0.5796,
+        2.1405,
+        0.1053
+      ],
+      "bounds_max": [
+        0.9148,
+        2.8905,
+        1.7453
+      ]
+    },
+    {
+      "name": "OBO_FIX | black lift handle",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        0.7108,
+        0.094,
+        0.249
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | dark front face",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1755,
+        2.1316,
+        0.9089
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        1.2876,
+        0.065,
+        1.1808
+      ],
+      "bounds_min": [
+        -0.4689,
+        2.0859,
+        0.3185
+      ],
+      "bounds_max": [
+        0.8198,
+        2.1772,
+        1.4993
+      ]
+    },
+    {
+      "name": "OBO_FIX | OBO BLUE LETTERING",
+      "type": "FONT",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1614,
+        2.0349,
+        0.9417
+      ],
+      "rotation_degrees": [
+        90.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        1.0847,
+        0.361,
+        0.012
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | orange edge 0.262",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        1.2728,
+        0.054,
+        0.0514
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | orange edge 1.345",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        1.2728,
+        0.054,
+        0.0514
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | orange upright -0.636",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        0.066,
+        0.0628,
+        1.0824
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "OBO_FIX | orange upright 0.636",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": "OBO_DUFFEL | MOVE WHOLE BAG",
+      "location": [
+        0.1676,
+        2.5155,
+        0.1053
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        1.17
+      ],
+      "dimensions": [
+        0.066,
+        0.0628,
+        1.0824
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "ROBOT | dark visor",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Robots"
+      ],
+      "parent": null,
+      "location": [
+        -1.2145,
+        1.8864,
+        1.8304
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.23,
+        0.02,
+        0.1
+      ],
+      "bounds_min": [
+        -1.3295,
+        1.8764,
+        1.7804
+      ],
+      "bounds_max": [
+        -1.0995,
+        1.8964,
+        1.8804
+      ]
+    },
+    {
+      "name": "ROBOT | desktop body",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Robots"
+      ],
+      "parent": null,
+      "location": [
+        -1.2145,
+        2.0444,
+        1.5404
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.24,
+        0.24,
+        0.34
+      ],
+      "bounds_min": [
+        -1.3345,
+        1.9244,
+        1.3704
+      ],
+      "bounds_max": [
+        -1.0945,
+        2.1644,
+        1.7104
+      ]
+    },
+    {
+      "name": "ROBOT | eye -0.058",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Robots"
+      ],
+      "parent": null,
+      "location": [
+        -1.2725,
+        1.8704,
+        1.8304
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.05,
+        0.032,
+        0.048
+      ],
+      "bounds_min": [
+        -1.2975,
+        1.8544,
+        1.8064
+      ],
+      "bounds_max": [
+        -1.2475,
+        1.8864,
+        1.8544
+      ]
+    },
+    {
+      "name": "ROBOT | eye 0.058",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Robots"
+      ],
+      "parent": null,
+      "location": [
+        -1.1565,
+        1.8704,
+        1.8304
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.05,
+        0.032,
+        0.048
+      ],
+      "bounds_min": [
+        -1.1815,
+        1.8544,
+        1.8064
+      ],
+      "bounds_max": [
+        -1.1315,
+        1.8864,
+        1.8544
+      ]
+    },
+    {
+      "name": "ROBOT | head",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Robots"
+      ],
+      "parent": null,
+      "location": [
+        -1.2145,
+        2.0444,
+        1.8104
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.34,
+        0.32,
+        0.3
+      ],
+      "bounds_min": [
+        -1.3845,
+        1.8844,
+        1.6604
+      ],
+      "bounds_max": [
+        -1.0445,
+        2.2044,
+        1.9604
+      ]
+    },
+    {
+      "name": "ROOM | back crown",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        2.955,
+        4.78
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        9.24,
+        0.26,
+        0.18
+      ],
+      "bounds_min": [
+        -4.62,
+        2.825,
+        4.69
+      ],
+      "bounds_max": [
+        4.62,
+        3.085,
+        4.87
+      ]
+    },
+    {
+      "name": "ROOM | base floor",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.025
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        9.13,
+        6.02,
+        0.08
+      ],
+      "bounds_min": [
+        -4.565,
+        -3.01,
+        -0.015
+      ],
+      "bounds_max": [
+        4.565,
+        3.01,
+        0.065
+      ]
+    },
+    {
+      "name": "ROOM | foundation",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        -0.14
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        9.38,
+        6.28,
+        0.28
+      ],
+      "bounds_min": [
+        -4.69,
+        -3.14,
+        -0.28
+      ],
+      "bounds_max": [
+        4.69,
+        3.14,
+        0.0
+      ]
+    },
+    {
+      "name": "ROOM | left crown",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        -4.52,
+        0.0,
+        4.78
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.27,
+        6.15,
+        0.18
+      ],
+      "bounds_min": [
+        -4.655,
+        -3.075,
+        4.69
+      ],
+      "bounds_max": [
+        -4.385,
+        3.075,
+        4.87
+      ]
+    },
+    {
+      "name": "ROOM | left wall",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        -4.52,
+        0.0,
+        2.38
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.17,
+        6.03,
+        4.76
+      ],
+      "bounds_min": [
+        -4.605,
+        -3.015,
+        0.0
+      ],
+      "bounds_max": [
+        -4.435,
+        3.015,
+        4.76
+      ]
+    },
+    {
+      "name": "ROOM | rear left wall",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        -1.525,
+        2.955,
+        2.38
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        6.05,
+        0.18,
+        4.76
+      ],
+      "bounds_min": [
+        -4.55,
+        2.865,
+        0.0
+      ],
+      "bounds_max": [
+        1.5,
+        3.045,
+        4.76
+      ]
+    },
+    {
+      "name": "ROOM | rear right nib",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        4.39,
+        2.955,
+        2.38
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.32,
+        0.18,
+        4.76
+      ],
+      "bounds_min": [
+        4.23,
+        2.865,
+        0.0
+      ],
+      "bounds_max": [
+        4.55,
+        3.045,
+        4.76
+      ]
+    },
+    {
+      "name": "ROOM | wall above window",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.955,
+        4.36
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.73,
+        0.18,
+        0.8
+      ],
+      "bounds_min": [
+        1.5,
+        2.865,
+        3.96
+      ],
+      "bounds_max": [
+        4.23,
+        3.045,
+        4.76
+      ]
+    },
+    {
+      "name": "ROOM | wall below window",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.955,
+        0.825
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.73,
+        0.18,
+        1.65
+      ],
+      "bounds_min": [
+        1.5,
+        2.865,
+        0.0
+      ],
+      "bounds_max": [
+        4.23,
+        3.045,
+        1.65
+      ]
+    },
+    {
+      "name": "SPORTS | stick hook",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": null,
+      "location": [
+        2.6727,
+        1.9063,
+        0.0321
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        -47.02
+      ],
+      "dimensions": [
+        0.2302,
+        0.136,
+        0.1147
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "SPORTS | white hockey ball",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Hockey Kit"
+      ],
+      "parent": null,
+      "location": [
+        -0.5324,
+        1.8624,
+        0.2207
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        -47.02
+      ],
+      "dimensions": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "bounds_min": [
+        -0.6878,
+        1.7069,
+        0.1107
+      ],
+      "bounds_max": [
+        -0.3769,
+        2.0179,
+        0.3307
+      ]
+    },
+    {
+      "name": "WARDROBE | back against left wall",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -4.4,
+        -1.6337,
+        2.22
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.09,
+        2.55,
+        4.4
+      ],
+      "bounds_min": [
+        -4.445,
+        -2.9087,
+        0.02
+      ],
+      "bounds_max": [
+        -4.355,
+        -0.3587,
+        4.42
+      ]
+    },
+    {
+      "name": "WARDROBE | drawer face 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.17,
+        -2.2237,
+        0.82
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.045,
+        0.84,
+        0.53
+      ],
+      "bounds_min": [
+        -3.1925,
+        -2.6437,
+        0.555
+      ],
+      "bounds_max": [
+        -3.1475,
+        -1.8037,
+        1.085
+      ]
+    },
+    {
+      "name": "WARDROBE | drawer face 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.17,
+        -1.0837,
+        0.82
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.045,
+        0.84,
+        0.53
+      ],
+      "bounds_min": [
+        -3.1925,
+        -1.5037,
+        0.555
+      ],
+      "bounds_max": [
+        -3.1475,
+        -0.6637,
+        1.085
+      ]
+    },
+    {
+      "name": "WARDROBE | drawer handle 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.13,
+        -2.2237,
+        0.85
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.03,
+        0.24,
+        0.022
+      ],
+      "bounds_min": [
+        -3.145,
+        -2.3437,
+        0.839
+      ],
+      "bounds_max": [
+        -3.115,
+        -2.1037,
+        0.861
+      ]
+    },
+    {
+      "name": "WARDROBE | drawer handle 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.13,
+        -1.0837,
+        0.85
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.03,
+        0.24,
+        0.022
+      ],
+      "bounds_min": [
+        -3.145,
+        -1.2037,
+        0.839
+      ],
+      "bounds_max": [
+        -3.115,
+        -0.9637,
+        0.861
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 0-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -2.2037,
+        3.87
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -2.4487,
+        3.82
+      ],
+      "bounds_max": [
+        -3.17,
+        -1.9587,
+        3.92
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 0-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -2.2037,
+        3.985
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -2.4487,
+        3.935
+      ],
+      "bounds_max": [
+        -3.17,
+        -1.9587,
+        4.035
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 1-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -1.5237,
+        3.87
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -1.7687,
+        3.82
+      ],
+      "bounds_max": [
+        -3.17,
+        -1.2787,
+        3.92
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 1-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -1.5237,
+        3.985
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -1.7687,
+        3.935
+      ],
+      "bounds_max": [
+        -3.17,
+        -1.2787,
+        4.035
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 2-0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -0.8237,
+        3.87
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -1.0687,
+        3.82
+      ],
+      "bounds_max": [
+        -3.17,
+        -0.5787,
+        3.92
+      ]
+    },
+    {
+      "name": "WARDROBE | folded shirt 2-1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.61,
+        -0.8237,
+        3.985
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.88,
+        0.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.05,
+        -1.0687,
+        3.935
+      ],
+      "bounds_max": [
+        -3.17,
+        -0.5787,
+        4.035
+      ]
+    },
+    {
+      "name": "WARDROBE | front end panel",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.75,
+        -2.8937,
+        2.22
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.38,
+        0.09,
+        4.4
+      ],
+      "bounds_min": [
+        -4.44,
+        -2.9387,
+        0.02
+      ],
+      "bounds_max": [
+        -3.06,
+        -2.8487,
+        4.42
+      ]
+    },
+    {
+      "name": "WARDROBE | hanger 00",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 01",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 02",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 03",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 04",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 05",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 06",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 07",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanger 08",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.022,
+        0.0209,
+        0.15
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanging rail",
+      "type": "CURVE",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        0.0,
+        -0.1737,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.062,
+        2.01,
+        0.059
+      ],
+      "bounds_min": null,
+      "bounds_max": null
+    },
+    {
+      "name": "WARDROBE | hanging shirt 00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -2.6037,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -2.7007,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -2.5067,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -2.3857,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -2.4827,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -2.2887,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -2.1677,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -2.2647,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -2.0707,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -1.9497,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -2.0467,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -1.8527,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -1.7317,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -1.8287,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -1.6347,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -1.5137,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -1.6107,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -1.4167,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -1.2957,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -1.3927,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -1.1987,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -1.0777,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -1.1747,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -0.9807,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | hanging shirt 08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.64,
+        -0.8597,
+        2.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.63,
+        0.194,
+        1.46
+      ],
+      "bounds_min": [
+        -3.955,
+        -0.9567,
+        1.7
+      ],
+      "bounds_max": [
+        -3.325,
+        -0.7627,
+        3.16
+      ]
+    },
+    {
+      "name": "WARDROBE | lower drawer shelf",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.75,
+        -1.6337,
+        0.37
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.44,
+        2.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.47,
+        -2.8787,
+        0.32
+      ],
+      "bounds_max": [
+        -3.03,
+        -0.3887,
+        0.42
+      ]
+    },
+    {
+      "name": "WARDROBE | open side front post",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.07,
+        -2.8937,
+        2.19
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.09,
+        4.3
+      ],
+      "bounds_min": [
+        -3.105,
+        -2.9387,
+        0.04
+      ],
+      "bounds_max": [
+        -3.035,
+        -2.8487,
+        4.34
+      ]
+    },
+    {
+      "name": "WARDROBE | open side rear post",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.07,
+        -0.3637,
+        2.19
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.09,
+        4.3
+      ],
+      "bounds_min": [
+        -3.105,
+        -0.4087,
+        0.04
+      ],
+      "bounds_max": [
+        -3.035,
+        -0.3187,
+        4.34
+      ]
+    },
+    {
+      "name": "WARDROBE | rear end panel",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.75,
+        -0.3637,
+        2.22
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.38,
+        0.09,
+        4.4
+      ],
+      "bounds_min": [
+        -4.44,
+        -0.4087,
+        0.02
+      ],
+      "bounds_max": [
+        -3.06,
+        -0.3187,
+        4.42
+      ]
+    },
+    {
+      "name": "WARDROBE | roof",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.75,
+        -1.6337,
+        4.43
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.45,
+        2.68,
+        0.13
+      ],
+      "bounds_min": [
+        -4.475,
+        -2.9737,
+        4.365
+      ],
+      "bounds_max": [
+        -3.025,
+        -0.2937,
+        4.495
+      ]
+    },
+    {
+      "name": "WARDROBE | storage drawer 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.67,
+        -2.2237,
+        0.82
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.96,
+        0.94,
+        0.61
+      ],
+      "bounds_min": [
+        -4.15,
+        -2.6937,
+        0.515
+      ],
+      "bounds_max": [
+        -3.19,
+        -1.7537,
+        1.125
+      ]
+    },
+    {
+      "name": "WARDROBE | storage drawer 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.67,
+        -1.0837,
+        0.82
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.96,
+        0.94,
+        0.61
+      ],
+      "bounds_min": [
+        -4.15,
+        -1.5537,
+        0.515
+      ],
+      "bounds_max": [
+        -3.19,
+        -0.6137,
+        1.125
+      ]
+    },
+    {
+      "name": "WARDROBE | upper folded shelf",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Wardrobe"
+      ],
+      "parent": null,
+      "location": [
+        -3.75,
+        -1.6337,
+        3.76
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.44,
+        2.49,
+        0.1
+      ],
+      "bounds_min": [
+        -4.47,
+        -2.8787,
+        3.71
+      ],
+      "bounds_max": [
+        -3.03,
+        -0.3887,
+        3.81
+      ]
+    },
+    {
+      "name": "WINDOW | blind 00",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        1.78
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        1.7455
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        1.8145
+      ]
+    },
+    {
+      "name": "WINDOW | blind 01",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        1.9006
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        1.8661
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        1.9351
+      ]
+    },
+    {
+      "name": "WINDOW | blind 02",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.0212
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        1.9867
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.0557
+      ]
+    },
+    {
+      "name": "WINDOW | blind 03",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.1418
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.1073
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.1763
+      ]
+    },
+    {
+      "name": "WINDOW | blind 04",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.2624
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.2279
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.2969
+      ]
+    },
+    {
+      "name": "WINDOW | blind 05",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.3829
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.3484
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.4174
+      ]
+    },
+    {
+      "name": "WINDOW | blind 06",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.5035
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.469
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.538
+      ]
+    },
+    {
+      "name": "WINDOW | blind 07",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.6241
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.5896
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.6586
+      ]
+    },
+    {
+      "name": "WINDOW | blind 08",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.7447
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.7102
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.7792
+      ]
+    },
+    {
+      "name": "WINDOW | blind 09",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.8653
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.8308
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        2.8998
+      ]
+    },
+    {
+      "name": "WINDOW | blind 10",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        2.9859
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        2.9514
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.0204
+      ]
+    },
+    {
+      "name": "WINDOW | blind 11",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.1065
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.072
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.141
+      ]
+    },
+    {
+      "name": "WINDOW | blind 12",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.2271
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.1926
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.2616
+      ]
+    },
+    {
+      "name": "WINDOW | blind 13",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.3476
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.3131
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.3821
+      ]
+    },
+    {
+      "name": "WINDOW | blind 14",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.4682
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.4337
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.5027
+      ]
+    },
+    {
+      "name": "WINDOW | blind 15",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.5888
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.5543
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.6233
+      ]
+    },
+    {
+      "name": "WINDOW | blind 16",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.7094
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.6749
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.7439
+      ]
+    },
+    {
+      "name": "WINDOW | blind 17",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.61,
+        3.83
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.63,
+        0.08,
+        0.069
+      ],
+      "bounds_min": [
+        1.55,
+        2.57,
+        3.7955
+      ],
+      "bounds_max": [
+        4.18,
+        2.65,
+        3.8645
+      ]
+    },
+    {
+      "name": "WINDOW | glass",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.96,
+        2.805
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.62,
+        0.025,
+        2.21
+      ],
+      "bounds_min": [
+        1.555,
+        2.9475,
+        1.7
+      ],
+      "bounds_max": [
+        4.175,
+        2.9725,
+        3.91
+      ]
+    },
+    {
+      "name": "WINDOW | horizontal frame 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.76,
+        1.65
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.88,
+        0.22,
+        0.13
+      ],
+      "bounds_min": [
+        1.425,
+        2.65,
+        1.585
+      ],
+      "bounds_max": [
+        4.305,
+        2.87,
+        1.715
+      ]
+    },
+    {
+      "name": "WINDOW | horizontal frame 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.76,
+        3.96
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.88,
+        0.22,
+        0.13
+      ],
+      "bounds_min": [
+        1.425,
+        2.65,
+        3.895
+      ],
+      "bounds_max": [
+        4.305,
+        2.87,
+        4.025
+      ]
+    },
+    {
+      "name": "WINDOW | sill",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        2.865,
+        2.54,
+        1.56
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.99,
+        0.34,
+        0.15
+      ],
+      "bounds_min": [
+        1.37,
+        2.37,
+        1.485
+      ],
+      "bounds_max": [
+        4.36,
+        2.71,
+        1.635
+      ]
+    },
+    {
+      "name": "WINDOW | vertical frame 0",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        1.5,
+        2.76,
+        2.805
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.13,
+        0.22,
+        2.48
+      ],
+      "bounds_min": [
+        1.435,
+        2.65,
+        1.565
+      ],
+      "bounds_max": [
+        1.565,
+        2.87,
+        4.045
+      ]
+    },
+    {
+      "name": "WINDOW | vertical frame 1",
+      "type": "MESH",
+      "collections": [
+        "AFIF | Architecture"
+      ],
+      "parent": null,
+      "location": [
+        4.23,
+        2.76,
+        2.805
+      ],
+      "rotation_degrees": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.13,
+        0.22,
+        2.48
+      ],
+      "bounds_min": [
+        4.165,
+        2.65,
+        1.565
+      ],
+      "bounds_max": [
+        4.295,
+        2.87,
+        4.045
+      ]
+    }
+  ]
+}
