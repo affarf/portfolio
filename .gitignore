@@ -5,6 +5,7 @@ node_modules/
 # Generated builds
 build/
 dist/
+/blender/
 
 # Cache
 .vite/
