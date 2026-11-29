@@ -8,6 +8,8 @@ import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { carouselCards } from '../nowData';
 import './MemoryCabinet.css';
+import { Suspense } from "react";
+import BedroomModel from "./BedroomModel";
 
 type Position = [number, number, number];
 
@@ -707,27 +709,39 @@ export default function MemoryCabinet() {
       <div className="memory-cabinet-layout">
         <div className="memory-cabinet-stage">
           <div className="memory-cabinet-canvas">
-            <Canvas
-              orthographic
-              
-                camera={{
-                  position: [8, 5.5, 12],
-                  zoom: 45,
-                  near: 0.1,
-                  far: 100,
-                }}
 
-              shadows
-              dpr={[1, 1.6]}
-              gl={{ antialias: true }}
-              fallback={
-                <div className="memory-cabinet-fallback">
-                  Choose an exhibit below to explore.
-                </div>
-              }
-            >
-              <Scene selected={activeIndex} onSelect={setSelected} />
-            </Canvas>
+        <Canvas
+          orthographic
+          camera={{
+            position: [10, 8, 12],
+            zoom: 45,
+            near: 0.1,
+            far: 100,
+          }}
+          shadows
+        >
+          <color attach="background" args={["#e9e1d4"]} />
+
+          <ambientLight intensity={1.5} />
+
+          <directionalLight
+            position={[5, 8, 6]}
+            intensity={2.5}
+            castShadow
+          />
+
+          <Suspense fallback={null}>
+            <BedroomModel />
+          </Suspense>
+
+          <OrbitControls
+            enablePan={false}
+            enableZoom={true}
+            minDistance={5}
+            maxDistance={25}
+          />
+        </Canvas>
+
           </div>
 
           <div className="memory-cabinet-bottom">
