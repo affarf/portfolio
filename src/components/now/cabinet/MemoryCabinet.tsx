@@ -728,7 +728,6 @@ export default function MemoryCabinet() {
             }}
             shadows
           >
-          <color attach="background" args={["#e9e1d4"]} />
 
           <ambientLight intensity={1.5} />
 

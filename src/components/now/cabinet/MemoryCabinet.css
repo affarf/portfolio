@@ -45,14 +45,14 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
- background:
-  radial-gradient(
-    ellipse at 50% 35%,
-    #e6ddd1 0%,
-    #d4c9bd 72%,
-    #c6b8aa 100%
+  padding: 20px 18px 24px;
+
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    #e9e1d6 0%,
+    #dcd1c5 72%,
+    #d1c4b7 100%
   );
-  padding: 8px 8px 18px;
 }
 
 .memory-cabinet-canvas {
@@ -61,7 +61,10 @@
   min-width: 0;
   position: relative;
   overflow: hidden;
+  background: transparent;
 }
+
+
 
 .memory-cabinet-canvas canvas {
   display: block;
@@ -85,8 +88,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 11px;
-  margin-top: -2px;
+  gap: 8px;
+  margin-top: 2px;
 }
 
 .memory-cabinet-hint {
@@ -359,5 +362,26 @@
 
   .memory-cabinet-choices button {
     transition: none;
+  }
+}
+@keyframes cabinet-story-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.memory-cabinet-story-heading {
+  animation: cabinet-story-enter 0.3s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .memory-cabinet-story-heading {
+    animation: none;
   }
 }
