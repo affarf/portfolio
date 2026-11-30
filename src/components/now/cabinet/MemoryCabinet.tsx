@@ -711,15 +711,17 @@ export default function MemoryCabinet() {
           <div className="memory-cabinet-canvas">
 
         <Canvas
-          orthographic
-          camera={{
-            position: [10, 8, 12],
-            zoom: 45,
-            near: 0.1,
-            far: 100,
-          }}
-          shadows
-        >
+            orthographic
+            dpr={[1, 2]}
+            gl={{ antialias: true }}
+            camera={{
+              position: [10, 7, 12],
+              zoom: 55,
+              near: 0.1,
+              far: 100,
+            }}
+            shadows
+          >
           <color attach="background" args={["#e9e1d4"]} />
 
           <ambientLight intensity={1.5} />
@@ -731,7 +733,7 @@ export default function MemoryCabinet() {
           />
 
           <Suspense fallback={null}>
-            <BedroomModel />
+            <BedroomModel onSelect={setSelected} />
           </Suspense>
 
           <OrbitControls
