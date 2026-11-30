@@ -45,21 +45,27 @@ const exhibitDetails = [
   {
     name: 'House M.D.',
     description:
-      'My all-time favorite TV show. The medical mysteries, House’s sarcasm, and the complicated characters keep me hooked.',
+      'My all-time favorite TV show. The medical mysteries, House’s sarcasm, and the complicated characters keep me hooked',
     object: 'THE HOUSE M.D. POSTER',
   },
   {
     name: 'Playboi Carti',
     description:
-      'My go-to music when I want something loud, energetic, and full of hype.',
+      'My go-to music when I want something loud, energetic, and full of hype',
     object: 'THE CARTI CONCERT POSTER',
   },
   {
     name: 'Frank Ocean',
     description:
-      'The soundtrack for slower moments. Frank Ocean is what I listen to when I want to relax and unwind.',
+      'The soundtrack for slower moments. Frank Ocean is what I listen to when I want to relax and unwind',
     object: 'THE BLOND POSTER',
   },
+  {
+  name: 'Little Memories',
+  description:
+    'A few snapshots of places I’ve been, people I’ve met, and moments worth keeping.',
+  object: 'THE PHOTO WALL',
+},
 
 ];
 

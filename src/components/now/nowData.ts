@@ -76,6 +76,13 @@ export const carouselCards: NowCard[] = [
       'For the quieter moments. Frank Ocean is what I put on when I want to relax, slow things down, and just enjoy the music.',
     image: blonde_poster,
   },
+  {
+  id: '09',
+  label: 'Little Memories',
+  content:
+    'Nine little snapshots of places, people, and moments I wanted to remember. Nothing too fancy, just a few memories I like keeping close.',
+  image: travel,
+},
 ];
 
 export const interests: NowCard[] = [

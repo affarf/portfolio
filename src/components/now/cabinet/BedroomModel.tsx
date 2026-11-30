@@ -23,7 +23,8 @@ type ItemId =
   | "bed"
   | "house"
   | "carti"
-  | "frank";
+  | "frank"
+  | "memories";
 
 const ITEM_STORIES: Record<ItemId, number> = {
   obo: 3,
@@ -34,6 +35,7 @@ const ITEM_STORIES: Record<ItemId, number> = {
   house: 5,
   carti: 6,
   frank: 7,
+  memories: 8,
 };
 
 function normalize(value: string) {
@@ -86,6 +88,13 @@ function classifyName(name: string): number | null {
     return 1;
 
   // CAMPUS & PERSONAL MEMORIES
+
+    // Nine-photo memory wall
+        // Only the nine-photo wall, not desk accessories
+        if (
+        /^afif up 0[1-9] /.test(n) ||
+        /^art photo tile [0-2] [0-2]$/.test(n)
+        ) return 8;
   // Other posters still go to Campus Life
   if (
     /photo|poster|picture|on air|scarf|badgers|cap|hat|wardrobe/.test(n)
@@ -223,6 +232,22 @@ function findPhysicalParts(
 // Specific poster parts.
 // Group by exact Blender object identity,
 // not by proximity to other wall decorations.
+
+if (id === "memories") {
+  return allMeshes.filter((mesh) => {
+    const n = normalize(mesh.name);
+
+    // Only the nine numbered wall photographs.
+    const wallPhoto = /^afif up 0[1-9] /.test(n);
+
+    // Only their 3x3 wall frames.
+    const wallFrame =
+      /^art photo tile [0-2] [0-2]$/.test(n);
+
+    return wallPhoto || wallFrame;
+  });
+}
+
 if (id === "house") {
   return allMeshes.filter((mesh) => {
     const n = normalize(mesh.name);
@@ -257,27 +282,48 @@ if (id === "carti") {
   });
 }
 
+  // COMPUTER ONLY
+  // Do not include unrelated items sitting on the desk.
+  if (id === "computer") {
+    return allMeshes.filter((mesh) => {
+      const n = normalize(mesh.name);
+
+      // Explicitly exclude personal desk items.
+      if (
+        /phone|iphone|photo|picture|frame|lamp|pencil|pen case|stationery|notebook|cup|mug/.test(n)
+      ) {
+        return false;
+      }
+
+      // Only the computer equipment.
+      return (
+        /monitor|keyboard|mouse|laptop|computer|screen|display/.test(n)
+      );
+    });
+  }
+
+
 
   // Find likely anchor meshes for the item
   const anchors = allMeshes.filter((mesh) => {
     const name = normalize(mesh.name);
 
-    switch (id) {
-      case "obo":
-        return /obo.*bag body|bag body/.test(name);
+        switch (id) {
+        case "obo":
+            return /obo.*bag body|bag body/.test(name);
 
-      case "travel":
-        return /suitcase|luggage/.test(name);
+        case "travel":
+            return /suitcase|luggage/.test(name);
 
-      case "computer":
-        return /desk.*table|desk.*surface|desk.*top/.test(name);
+        case "robot":
+            return /robot.*body|robot.*head|temi/.test(name);
 
-      case "robot":
-        return /robot.*body|robot.*head|temi/.test(name);
+        case "bed":
+            return /bed.*frame|bed.*base|mattress/.test(name);
 
-      case "bed":
-        return /bed.*frame|bed.*base|mattress/.test(name);
-    }
+        default:
+            return false;
+        }
   });
 
   if (!anchors.length) {
@@ -416,6 +462,7 @@ function prepareInteractiveScene(original: THREE.Group) {
 
   // Group smaller objects first, to reduce overlap.
 const items: ItemId[] = [
+  "memories",
   "house",
   "carti",
   "frank",
