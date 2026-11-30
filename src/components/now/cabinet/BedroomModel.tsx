@@ -256,8 +256,61 @@ function findPhysicalParts(
     }
   }
 
+
+  // Include the entire helmet and its face cage
+  // when grouping the OBO bag.
+  if (id === "obo") {
+    const helmetParts = allMeshes.filter((mesh) => {
+      const name = normalize(mesh.name);
+
+      return /helmet|faceguard|face guard|facemask|face mask|cage|grille|grill/.test(name);
+    });
+
+    // Only use helmet parts near this particular OBO bag.
+    const helmetSearchArea = area.clone().expandByVector(
+      new THREE.Vector3(0.35, 0.8, 0.35)
+    );
+
+    const helmetBounds = new THREE.Box3();
+
+    for (const mesh of helmetParts) {
+      const box = new THREE.Box3().setFromObject(mesh);
+
+      if (helmetSearchArea.intersectsBox(box)) {
+        helmetBounds.union(box);
+
+        if (!selected.includes(mesh)) {
+          selected.push(mesh);
+        }
+      }
+    }
+
+    // Catch generic Blender meshes used for the cage bars,
+    // which may just be named Cube, Cylinder, etc.
+    if (!helmetBounds.isEmpty()) {
+      helmetBounds.expandByScalar(0.14);
+
+      for (const mesh of allMeshes) {
+        if (selected.includes(mesh)) continue;
+
+        const box = new THREE.Box3().setFromObject(mesh);
+        const dimensions = box.getSize(new THREE.Vector3());
+
+        const smallPart =
+          dimensions.x < 0.65 &&
+          dimensions.y < 0.65 &&
+          dimensions.z < 0.65;
+
+        if (smallPart && helmetBounds.intersectsBox(box)) {
+          selected.push(mesh);
+        }
+      }
+    }
+  }
+
   return selected;
 }
+
 
 function prepareInteractiveScene(original: THREE.Group) {
   // Clone before reparenting: don't mutate the cached GLB.
