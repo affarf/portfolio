@@ -1,15 +1,15 @@
 
-import { useEffect, useState } from 'react';
-import type { ReactNode } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import * as THREE from 'three';
-import { Canvas, ThreeEvent, useThree } from '@react-three/fiber';
+import { Canvas, useThree } from '@react-three/fiber';
+import type { ThreeEvent } from '@react-three/fiber';
 import { Float, OrbitControls } from '@react-three/drei';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { carouselCards } from '../nowData';
 import './MemoryCabinet.css';
-import { Suspense } from "react";
-import BedroomModel from "./BedroomModel";
+import BedroomModel from './BedroomModel';
+import MemoryCollage from './MemoryCollage';
 
 type Position = [number, number, number];
 
@@ -807,14 +807,20 @@ const card = carouselCards[activeIndex];
             </p>
           </div>
 
-          <figure className="memory-cabinet-photo">
+        <figure
+          className={`memory-cabinet-photo${activeIndex === 8 ? ' memory-cabinet-photo--collage' : ''}`}
+        >
+          {activeIndex === 8 ? (
+            <MemoryCollage />
+          ) : (
             <img
               key={card.image}
               src={card.image}
               alt={card.label}
               loading="lazy"
             />
-          </figure>
+          )}
+        </figure>
 
           <div className="memory-cabinet-story-footer">
             <span>{detail.object}</span>

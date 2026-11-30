@@ -4,9 +4,6 @@ import { useFrame, useThree } from "@react-three/fiber";
 import type { ThreeEvent } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
-import housePoster from "../../../assets/now/house_poster.png";
-import cartiPoster from "../../../assets/now/carti_concert.png";
-import blondPoster from "../../../assets/now/blond_poster.png";
 
 const MODEL_URL =
   `${import.meta.env.BASE_URL}models/curiosity-cabinet.glb`;

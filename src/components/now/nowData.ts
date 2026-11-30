@@ -81,7 +81,7 @@ export const carouselCards: NowCard[] = [
   label: 'Little Memories',
   content:
     'Nine little snapshots of places, people, and moments I wanted to remember. Nothing too fancy, just a few memories I like keeping close.',
-  image: travel,
+  image: `${import.meta.env.BASE_URL}images/memories/friends.jpeg`,
 },
 ];
 
