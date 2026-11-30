@@ -646,13 +646,19 @@ function Scene({
     <>
       <color attach="background" args={['#e9e1d4']} />
 
-      <ambientLight intensity={1.7} />
-      <directionalLight
-        position={[-3, 7, 7]}
-        intensity={2.1}
-        castShadow
-        shadow-mapSize={[1024, 1024]}
-      />
+      <ambientLight intensity={0.9} />
+
+        <hemisphereLight
+          args={["#fff0dd", "#9f9186", 1.0]}
+        />
+
+        <directionalLight
+          position={[-4, 9, 6]}
+          intensity={1.7}
+          castShadow
+          shadow-mapSize={[2048, 2048]}
+          shadow-bias={-0.0002}
+        />
       <directionalLight
         position={[5, 3, 4]}
         intensity={0.65}
@@ -702,8 +708,8 @@ export default function MemoryCabinet() {
       aria-labelledby="memory-cabinet-title"
     >
       <header className="memory-cabinet-heading">
-        <p className="now-eyebrow">THE LITTLE ARCHIVE / VOL. 01</p>
-        <h2 id="memory-cabinet-title">The Curiosity Cabinet</h2>
+        <p className="now-eyebrow">THE LITTLE WORLD / VOL. 01</p>
+        <h2 id="memory-cabinet-title">Little World of Mine</h2>
       </header>
 
       <div className="memory-cabinet-layout">
@@ -748,25 +754,8 @@ export default function MemoryCabinet() {
 
           <div className="memory-cabinet-bottom">
             <p className="memory-cabinet-hint">
-              ✦ PICK SOMETHING UP
+              Click around and discover what keeps me busy
             </p>
-
-            <nav
-              className="memory-cabinet-choices"
-              aria-label="Cabinet exhibits"
-            >
-              {exhibitDetails.map((item, index) => (
-                <button
-                  key={item.name}
-                  type="button"
-                  className={activeIndex === index ? 'is-selected' : ''}
-                  onClick={() => setSelected(index)}
-                  aria-pressed={activeIndex === index}
-                >
-                  {String(index + 1).padStart(2, '0')}
-                </button>
-              ))}
-            </nav>
           </div>
         </div>
 
