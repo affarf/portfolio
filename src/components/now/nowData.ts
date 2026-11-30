@@ -8,6 +8,9 @@ import travel from '../../assets/now/travel.jpg';
 import career from '../../assets/now/career.jpg';
 import research from '../../assets/now/research.jpg';
 import together from '../../assets/now/together.jpg';
+import house from '../../assets/now/house_poster.png';
+import carti from '../../assets/now/carti_concert.png';
+import blonde_poster from '../../assets/now/blond_poster.png';
 
 export type NowCard = {
   id: string;
@@ -51,6 +54,27 @@ export const carouselCards: NowCard[] = [
     content:
       'Planning my next budget-friendly trip, from routes and timing to the little details',
     image: travel,
+  },
+  {
+    id: '06',
+    label: 'House M.D.',
+    content:
+      'My all-time favorite TV show. I love the medical mysteries, the sarcasm, and how House somehow manages to be both a genius and an absolute menace.',
+    image: house,
+  },
+  {
+    id: '07',
+    label: 'Playboi Carti',
+    content:
+      'My go-to when I want something loud and full of energy. Carti is basically the soundtrack for when I need to get hyped.',
+    image: carti,
+  },
+  {
+    id: '08',
+    label: 'Frank Ocean',
+    content:
+      'For the quieter moments. Frank Ocean is what I put on when I want to relax, slow things down, and just enjoy the music.',
+    image: blonde_poster,
   },
 ];
 

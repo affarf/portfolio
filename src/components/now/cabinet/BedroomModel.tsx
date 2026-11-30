@@ -4,6 +4,9 @@ import { useFrame, useThree } from "@react-three/fiber";
 import type { ThreeEvent } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
+import housePoster from "../../../assets/now/house_poster.png";
+import cartiPoster from "../../../assets/now/carti_concert.png";
+import blondPoster from "../../../assets/now/blond_poster.png";
 
 const MODEL_URL =
   `${import.meta.env.BASE_URL}models/curiosity-cabinet.glb`;
@@ -17,7 +20,10 @@ type ItemId =
   | "computer"
   | "robot"
   | "travel"
-  | "bed";
+  | "bed"
+  | "house"
+  | "carti"
+  | "frank";
 
 const ITEM_STORIES: Record<ItemId, number> = {
   obo: 3,
@@ -25,6 +31,9 @@ const ITEM_STORIES: Record<ItemId, number> = {
   robot: 1,
   travel: 4,
   bed: 3,
+  house: 5,
+  carti: 6,
+  frank: 7,
 };
 
 function normalize(value: string) {
@@ -34,35 +43,72 @@ function normalize(value: string) {
     .trim();
 }
 
+
 function classifyName(name: string): number | null {
   const n = normalize(name);
 
+  // SPECIFIC POSTERS FIRST
+  // 5 = House M.D.
+  // 6 = Playboi Carti
+  // 7 = Frank Ocean
+
+
+  // HOUSE M.D. — exhibit 5
+  if (
+    /^afif poster image 1$/.test(n) ||
+    /^art framed poster 1$/.test(n) ||
+    /^art picture 1$/.test(n) ||
+    /\bhouse\b/.test(n)
+  ) return 5;
+
+  // PLAYBOI CARTI — exhibit 6
+  if (/\bcarti\b/.test(n)) return 6;
+
+  // FRANK OCEAN — exhibit 7
+  if (
+    /^afif poster image 0$/.test(n) ||
+    /^art framed poster 0$/.test(n) ||
+    /^art picture 0$/.test(n) ||
+    /\bfrank\b|\bblond\b|\bblonde\b/.test(n)
+  ) return 7;
+
+
+  // SPORTS
   if (/obo|goalie|helmet|hockey|field stick|trophy/.test(n))
     return 3;
 
+  // TRAVEL
   if (/suitcase|luggage|travel bag/.test(n))
     return 4;
 
+  // RESEARCH
   if (/robot|temi|research|shelf|book/.test(n))
     return 1;
 
+  // CAMPUS & PERSONAL MEMORIES
+  // Other posters still go to Campus Life
   if (
-    /photo|poster|picture|carti|blond|house|on air|scarf|badgers|cap|hat|wardrobe/.test(n)
-  )
-    return 2;
+    /photo|poster|picture|on air|scarf|badgers|cap|hat|wardrobe/.test(n)
+  ) return 2;
 
+  // BEDROOM & SPORTS LIFE
   if (/bed|duvet|pillow|blanket|throw|mattress/.test(n))
     return 3;
 
+  // CAREER
   if (/desk|monitor|keyboard|mouse|laptop|computer|chair|lamp/.test(n))
     return 0;
 
   return null;
 }
 
-function classifyObject(object: THREE.Object3D): number | null {
+
+function classifyObject(
+  object: THREE.Object3D
+): number | null {
   let current: THREE.Object3D | null = object;
 
+  // First: check interactive parent groups.
   while (current) {
     const itemId = current.userData.interactiveId as
       | ItemId
@@ -72,6 +118,13 @@ function classifyObject(object: THREE.Object3D): number | null {
       return ITEM_STORIES[itemId];
     }
 
+    current = current.parent;
+  }
+
+  // Second: fall back to individual object names.
+  current = object;
+
+  while (current) {
     const index = classifyName(current.name);
 
     if (index !== null) return index;
@@ -165,6 +218,45 @@ function findPhysicalParts(
       allMeshes.push(obj);
     }
   });
+
+
+// Specific poster parts.
+// Group by exact Blender object identity,
+// not by proximity to other wall decorations.
+if (id === "house") {
+  return allMeshes.filter((mesh) => {
+    const n = normalize(mesh.name);
+
+    return (
+      /^art framed poster 1(?: \d+)?$/.test(n) ||
+      /^art picture 1(?: \d+)?$/.test(n) ||
+      /^afif poster image 1(?: \d+)?$/.test(n)
+    );
+  });
+}
+
+if (id === "frank") {
+  return allMeshes.filter((mesh) => {
+    const n = normalize(mesh.name);
+
+    return (
+      /^art framed poster 0(?: \d+)?$/.test(n) ||
+      /^art picture 0(?: \d+)?$/.test(n) ||
+      /^afif poster image 0(?: \d+)?$/.test(n)
+    );
+  });
+}
+
+if (id === "carti") {
+  return allMeshes.filter((mesh) => {
+    const n = normalize(mesh.name);
+
+    return (
+      /^carti /.test(n)
+    );
+  });
+}
+
 
   // Find likely anchor meshes for the item
   const anchors = allMeshes.filter((mesh) => {
@@ -323,13 +415,16 @@ function prepareInteractiveScene(original: THREE.Group) {
   const groups = new Map<ItemId, THREE.Group>();
 
   // Group smaller objects first, to reduce overlap.
-  const items: ItemId[] = [
-    "obo",
-    "travel",
-    "robot",
-    "computer",
-    "bed",
-  ];
+const items: ItemId[] = [
+  "house",
+  "carti",
+  "frank",
+  "obo",
+  "travel",
+  "robot",
+  "computer",
+  "bed",
+];
 
   items.forEach((id) => {
     const parts = findPhysicalParts(
@@ -493,7 +588,13 @@ export default function BedroomModel({ onSelect }: Props) {
       point: event.point.clone(),
     };
 
-    onSelect(index);
+    console.log("[Bedroom click]", {
+  mesh: event.object.name,
+  group: target.name,
+  exhibitIndex: index,
+});
+
+onSelect(index);
   }
 
   function handlePointerMove(
